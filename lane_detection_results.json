@@ -1,0 +1,7290 @@
+[
+  {
+    "timestamp": "2026-03-18T13:44:51.714339",
+    "frame": 2,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2961670426040302,
+    "dist_right": 2.20383295739597
+  },
+  {
+    "timestamp": "2026-03-18T13:44:52.006014",
+    "frame": 3,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4720145797620618,
+    "dist_right": 2.027985420237938
+  },
+  {
+    "timestamp": "2026-03-18T13:44:52.126822",
+    "frame": 4,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5855687294188268,
+    "dist_right": 1.914431270581173
+  },
+  {
+    "timestamp": "2026-03-18T13:44:52.254237",
+    "frame": 5,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.487907804294806,
+    "dist_right": 2.0120921957051943
+  },
+  {
+    "timestamp": "2026-03-18T13:44:52.363571",
+    "frame": 6,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3878246145832271,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:52.467716",
+    "frame": 7,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.448917245706608,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:52.580673",
+    "frame": 8,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4292300233936748,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:52.690108",
+    "frame": 9,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6193194981596322,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:52.798363",
+    "frame": 10,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6293259386813508,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:52.914201",
+    "frame": 11,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7625548281631949,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:53.028205",
+    "frame": 12,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2972621770169057,
+    "dist_right": 2.202737822983094
+  },
+  {
+    "timestamp": "2026-03-18T13:44:53.136174",
+    "frame": 13,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3396477869668442,
+    "dist_right": 2.160352213033156
+  },
+  {
+    "timestamp": "2026-03-18T13:44:53.243544",
+    "frame": 14,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3407161609297664,
+    "dist_right": 2.1592838390702336
+  },
+  {
+    "timestamp": "2026-03-18T13:44:53.358426",
+    "frame": 15,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2165027518173637,
+    "dist_right": 2.2834972481826363
+  },
+  {
+    "timestamp": "2026-03-18T13:44:53.502775",
+    "frame": 16,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3458418593578798,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:53.616567",
+    "frame": 17,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0236811850918701,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:53.743582",
+    "frame": 18,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.155927070410548,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:53.866231",
+    "frame": 19,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2148077642965809,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:53.977099",
+    "frame": 20,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2014847188189437,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:54.100045",
+    "frame": 21,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6080233214470763,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:54.216043",
+    "frame": 22,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7328476075905506,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:54.336484",
+    "frame": 23,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.3095864378592528,
+    "dist_right": 1.190413562140747
+  },
+  {
+    "timestamp": "2026-03-18T13:44:54.467220",
+    "frame": 24,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.2904680721941006,
+    "dist_right": 1.2095319278058998
+  },
+  {
+    "timestamp": "2026-03-18T13:44:54.586674",
+    "frame": 25,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.2622820902745753,
+    "dist_right": 1.2377179097254245
+  },
+  {
+    "timestamp": "2026-03-18T13:44:54.695444",
+    "frame": 26,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.209369497595676,
+    "dist_right": 1.2906305024043243
+  },
+  {
+    "timestamp": "2026-03-18T13:44:54.805610",
+    "frame": 27,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7258163367548591,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:54.916794",
+    "frame": 28,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9226599335599555,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:55.042973",
+    "frame": 29,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9268215552805932,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:55.157251",
+    "frame": 30,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.870480184941635,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:55.279489",
+    "frame": 31,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7033954554795296,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:55.397432",
+    "frame": 32,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4612520154999225,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:55.530635",
+    "frame": 33,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2535939866419843,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:55.651739",
+    "frame": 34,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.925993488448248,
+    "dist_right": 2.574006511551752
+  },
+  {
+    "timestamp": "2026-03-18T13:44:55.771510",
+    "frame": 35,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0068133723970334,
+    "dist_right": 2.4931866276029666
+  },
+  {
+    "timestamp": "2026-03-18T13:44:55.885933",
+    "frame": 36,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.898510970594932,
+    "dist_right": 2.601489029405068
+  },
+  {
+    "timestamp": "2026-03-18T13:44:55.994829",
+    "frame": 37,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0083731116911017,
+    "dist_right": 2.491626888308898
+  },
+  {
+    "timestamp": "2026-03-18T13:44:56.110873",
+    "frame": 38,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4177136611289725,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:56.223860",
+    "frame": 39,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3546678297996844,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:56.351995",
+    "frame": 40,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3940677767978686,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:56.471351",
+    "frame": 41,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.341932317308366,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:56.596317",
+    "frame": 42,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8222634414364083,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:56.717745",
+    "frame": 43,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8437920471367293,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:56.832486",
+    "frame": 44,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7242761728048392,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:56.948449",
+    "frame": 45,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8719135641704197,
+    "dist_right": 1.6280864358295803
+  },
+  {
+    "timestamp": "2026-03-18T13:44:57.051667",
+    "frame": 46,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6935148215526936,
+    "dist_right": 1.8064851784473066
+  },
+  {
+    "timestamp": "2026-03-18T13:44:57.164568",
+    "frame": 47,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7136269989767077,
+    "dist_right": 1.7863730010232923
+  },
+  {
+    "timestamp": "2026-03-18T13:44:57.268916",
+    "frame": 48,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8750790715941477,
+    "dist_right": 1.6249209284058526
+  },
+  {
+    "timestamp": "2026-03-18T13:44:57.366427",
+    "frame": 49,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7692408899901326,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:57.471015",
+    "frame": 50,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8392361925437137,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:57.564559",
+    "frame": 51,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.027353533552402,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:57.666621",
+    "frame": 52,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9869604043999836,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:57.777116",
+    "frame": 53,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.0866139107530843,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:57.878780",
+    "frame": 54,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.346063138528168,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:57.983482",
+    "frame": 55,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.4167469764999123,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:58.089407",
+    "frame": 56,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.769830390385211,
+    "dist_right": 0.7301696096147893
+  },
+  {
+    "timestamp": "2026-03-18T13:44:58.196011",
+    "frame": 57,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.6694444431634547,
+    "dist_right": 0.830555556836545
+  },
+  {
+    "timestamp": "2026-03-18T13:44:58.312591",
+    "frame": 58,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.654543769325523,
+    "dist_right": 0.8454562306744767
+  },
+  {
+    "timestamp": "2026-03-18T13:44:58.414732",
+    "frame": 59,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.59102904669333,
+    "dist_right": 0.9089709533066702
+  },
+  {
+    "timestamp": "2026-03-18T13:44:58.509531",
+    "frame": 60,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4485743490678273,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:58.616823",
+    "frame": 61,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7428749423637104,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:58.711899",
+    "frame": 62,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7630540349985984,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:58.822071",
+    "frame": 63,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9335840148375476,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:58.936743",
+    "frame": 64,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7636103772812863,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:59.038479",
+    "frame": 65,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7660997679537997,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:59.147120",
+    "frame": 66,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5856159558958272,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:59.252878",
+    "frame": 67,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.030900715850907,
+    "dist_right": 1.4690992841490933
+  },
+  {
+    "timestamp": "2026-03-18T13:44:59.365144",
+    "frame": 68,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9964073319434685,
+    "dist_right": 1.5035926680565317
+  },
+  {
+    "timestamp": "2026-03-18T13:44:59.482560",
+    "frame": 69,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9809844418627842,
+    "dist_right": 1.5190155581372156
+  },
+  {
+    "timestamp": "2026-03-18T13:44:59.591745",
+    "frame": 70,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.1131857784080044,
+    "dist_right": 1.3868142215919959
+  },
+  {
+    "timestamp": "2026-03-18T13:44:59.698506",
+    "frame": 71,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7358373882611307,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:59.812032",
+    "frame": 72,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7888760020409697,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:44:59.915571",
+    "frame": 73,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.682108635057796,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:00.022411",
+    "frame": 74,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4335850137078487,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:00.130957",
+    "frame": 75,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4131797393722187,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:00.241511",
+    "frame": 76,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4640759455185839,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:00.354095",
+    "frame": 77,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.340165935267297,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:00.460320",
+    "frame": 78,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9297962635105734,
+    "dist_right": 2.5702037364894266
+  },
+  {
+    "timestamp": "2026-03-18T13:45:00.569598",
+    "frame": 79,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.8819923564108741,
+    "dist_right": 2.618007643589126
+  },
+  {
+    "timestamp": "2026-03-18T13:45:00.683876",
+    "frame": 80,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.8583033029325554,
+    "dist_right": 2.6416966970674447
+  },
+  {
+    "timestamp": "2026-03-18T13:45:00.795331",
+    "frame": 81,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9571951575222258,
+    "dist_right": 2.542804842477774
+  },
+  {
+    "timestamp": "2026-03-18T13:45:00.904421",
+    "frame": 82,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5758322190848943,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:01.011708",
+    "frame": 83,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6764416999033895,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:01.130492",
+    "frame": 84,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.734808287224046,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:01.249501",
+    "frame": 85,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6103772566256662,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:01.359348",
+    "frame": 86,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.697623174014552,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:01.468383",
+    "frame": 87,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9591180087523248,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:01.578908",
+    "frame": 88,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.2152642076044753,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:01.689498",
+    "frame": 89,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8341063717981128,
+    "dist_right": 1.6658936282018872
+  },
+  {
+    "timestamp": "2026-03-18T13:45:01.798202",
+    "frame": 90,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8097810778028773,
+    "dist_right": 1.690218922197123
+  },
+  {
+    "timestamp": "2026-03-18T13:45:01.906395",
+    "frame": 91,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.699569442136783,
+    "dist_right": 1.8004305578632165
+  },
+  {
+    "timestamp": "2026-03-18T13:45:02.015872",
+    "frame": 92,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6522852504001797,
+    "dist_right": 1.8477147495998203
+  },
+  {
+    "timestamp": "2026-03-18T13:45:02.126633",
+    "frame": 93,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.0215776052236762,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:02.233731",
+    "frame": 94,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.181174556795145,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:02.342998",
+    "frame": 95,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.571641662018175,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:02.451945",
+    "frame": 96,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.5928079187696293,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:02.559856",
+    "frame": 97,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.443723852816821,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:02.672476",
+    "frame": 98,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.1865976125063096,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:02.783227",
+    "frame": 99,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.132190088586488,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:02.892228",
+    "frame": 100,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5411783531606078,
+    "dist_right": 1.958821646839392
+  },
+  {
+    "timestamp": "2026-03-18T13:45:03.003455",
+    "frame": 101,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5520848135978258,
+    "dist_right": 1.9479151864021742
+  },
+  {
+    "timestamp": "2026-03-18T13:45:03.110860",
+    "frame": 102,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.633455864937397,
+    "dist_right": 1.8665441350626033
+  },
+  {
+    "timestamp": "2026-03-18T13:45:03.221065",
+    "frame": 103,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5346708365960509,
+    "dist_right": 1.965329163403949
+  },
+  {
+    "timestamp": "2026-03-18T13:45:03.330089",
+    "frame": 104,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6876329603633797,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:03.443078",
+    "frame": 105,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.646330999215837,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:03.554632",
+    "frame": 106,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.638716798691637,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:03.665834",
+    "frame": 107,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9421652707759898,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:03.779027",
+    "frame": 108,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.0903967114282116,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:03.891557",
+    "frame": 109,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.18024387670367,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:04.007886",
+    "frame": 110,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.0224053592239555,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:04.116775",
+    "frame": 111,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6971330802389457,
+    "dist_right": 1.8028669197610543
+  },
+  {
+    "timestamp": "2026-03-18T13:45:04.227152",
+    "frame": 112,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8098554629826096,
+    "dist_right": 1.6901445370173904
+  },
+  {
+    "timestamp": "2026-03-18T13:45:04.337009",
+    "frame": 113,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.811067429292947,
+    "dist_right": 1.6889325707070528
+  },
+  {
+    "timestamp": "2026-03-18T13:45:04.446337",
+    "frame": 114,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7546765452588415,
+    "dist_right": 1.745323454741158
+  },
+  {
+    "timestamp": "2026-03-18T13:45:04.556758",
+    "frame": 115,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.1467153513753865,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:04.663967",
+    "frame": 116,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.682737827557423,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:04.778161",
+    "frame": 117,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4124327650380555,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:04.886885",
+    "frame": 118,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.513270501204568,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:04.992999",
+    "frame": 119,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3822650500030873,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:05.101640",
+    "frame": 120,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5108441163865245,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:05.210407",
+    "frame": 121,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7489674171134657,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:05.323140",
+    "frame": 122,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5035018100923836,
+    "dist_right": 1.9964981899076164
+  },
+  {
+    "timestamp": "2026-03-18T13:45:05.434164",
+    "frame": 123,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5972677290742763,
+    "dist_right": 1.9027322709257235
+  },
+  {
+    "timestamp": "2026-03-18T13:45:05.542541",
+    "frame": 124,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6912698620697384,
+    "dist_right": 1.808730137930262
+  },
+  {
+    "timestamp": "2026-03-18T13:45:05.649912",
+    "frame": 125,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6710061399724352,
+    "dist_right": 1.8289938600275648
+  },
+  {
+    "timestamp": "2026-03-18T13:45:05.759912",
+    "frame": 126,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.995217380283802,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:05.867625",
+    "frame": 127,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9846510156699253,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:05.977695",
+    "frame": 128,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8023781506744148,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:06.090276",
+    "frame": 129,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.818771668965137,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:06.206578",
+    "frame": 130,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8792095734473737,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:06.311759",
+    "frame": 131,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7120658282949868,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:06.419304",
+    "frame": 132,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6240536563571288,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:06.532503",
+    "frame": 133,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2244264951272812,
+    "dist_right": 2.275573504872719
+  },
+  {
+    "timestamp": "2026-03-18T13:45:06.640068",
+    "frame": 134,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.191960415225151,
+    "dist_right": 2.308039584774849
+  },
+  {
+    "timestamp": "2026-03-18T13:45:06.758124",
+    "frame": 135,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2245099540842215,
+    "dist_right": 2.2754900459157787
+  },
+  {
+    "timestamp": "2026-03-18T13:45:06.864385",
+    "frame": 136,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2370004813636681,
+    "dist_right": 2.2629995186363323
+  },
+  {
+    "timestamp": "2026-03-18T13:45:06.972711",
+    "frame": 137,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5152681858839703,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:07.081522",
+    "frame": 138,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4078077225464096,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:07.191598",
+    "frame": 139,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2541972456373613,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:07.300413",
+    "frame": 140,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2324182462913573,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:07.414554",
+    "frame": 141,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3337018791405255,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:07.522974",
+    "frame": 142,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4442082733933113,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:07.630278",
+    "frame": 143,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5663173233001664,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:07.743196",
+    "frame": 144,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7423188653881547,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:07.851277",
+    "frame": 145,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8985255125682738,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:07.959449",
+    "frame": 146,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.983699965203568,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:08.072617",
+    "frame": 147,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9950983346219173,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:08.177984",
+    "frame": 148,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7910060679913502,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:08.288974",
+    "frame": 149,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4995360696821927,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:08.403151",
+    "frame": 150,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2998351382086601,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:08.511909",
+    "frame": 151,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6342872153200418,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:08.623376",
+    "frame": 152,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6161441426356065,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:08.732670",
+    "frame": 153,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3876730120316982,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:08.841671",
+    "frame": 154,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6765329038499444,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:08.966801",
+    "frame": 155,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8246350653498447,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:09.080035",
+    "frame": 156,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.922275123663509,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:09.190471",
+    "frame": 157,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9457164075693338,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:09.305593",
+    "frame": 158,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.776765628171256,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:09.436316",
+    "frame": 159,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.74787023597629,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:09.555922",
+    "frame": 160,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9357699600944342,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:09.662252",
+    "frame": 161,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7996986008223967,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:09.773899",
+    "frame": 162,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9984843516008273,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:09.882629",
+    "frame": 163,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7544500309186082,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:09.993087",
+    "frame": 164,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4461816726544383,
+    "dist_right": 2.053818327345562
+  },
+  {
+    "timestamp": "2026-03-18T13:45:10.109725",
+    "frame": 165,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5019203491143511,
+    "dist_right": 1.9980796508856487
+  },
+  {
+    "timestamp": "2026-03-18T13:45:10.242171",
+    "frame": 166,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.406027297573399,
+    "dist_right": 2.093972702426601
+  },
+  {
+    "timestamp": "2026-03-18T13:45:10.357813",
+    "frame": 167,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5899618695169244,
+    "dist_right": 1.9100381304830756
+  },
+  {
+    "timestamp": "2026-03-18T13:45:10.479489",
+    "frame": 168,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.92079173249912,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:10.590382",
+    "frame": 169,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9394903061186233,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:10.697063",
+    "frame": 170,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9109670512292312,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:10.816816",
+    "frame": 171,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6498514387942163,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:10.945301",
+    "frame": 172,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5996005915443898,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:11.066099",
+    "frame": 173,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7654006500785941,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:11.177873",
+    "frame": 174,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7037469823810942,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:11.301835",
+    "frame": 175,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9360159384135498,
+    "dist_right": 1.5639840615864502
+  },
+  {
+    "timestamp": "2026-03-18T13:45:11.412190",
+    "frame": 176,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6976208320406692,
+    "dist_right": 1.8023791679593308
+  },
+  {
+    "timestamp": "2026-03-18T13:45:11.519989",
+    "frame": 177,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6729375409501086,
+    "dist_right": 1.8270624590498914
+  },
+  {
+    "timestamp": "2026-03-18T13:45:11.637851",
+    "frame": 178,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7180038571144947,
+    "dist_right": 1.7819961428855053
+  },
+  {
+    "timestamp": "2026-03-18T13:45:11.760245",
+    "frame": 179,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3753547031396183,
+    "dist_right": 2.1246452968603817
+  },
+  {
+    "timestamp": "2026-03-18T13:45:11.882951",
+    "frame": 180,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.0158563181681073,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:11.990857",
+    "frame": 181,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8857906185244937,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:12.100082",
+    "frame": 182,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8218251479883167,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:12.215433",
+    "frame": 183,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6345005962044845,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:12.338133",
+    "frame": 184,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6179885856804204,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:12.457042",
+    "frame": 185,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6235245692936815,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:12.578020",
+    "frame": 186,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.671469640540774,
+    "dist_right": 1.828530359459226
+  },
+  {
+    "timestamp": "2026-03-18T13:45:12.701224",
+    "frame": 187,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6303328628275005,
+    "dist_right": 1.8696671371724995
+  },
+  {
+    "timestamp": "2026-03-18T13:45:12.824804",
+    "frame": 188,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6749556805606345,
+    "dist_right": 1.8250443194393655
+  },
+  {
+    "timestamp": "2026-03-18T13:45:12.932913",
+    "frame": 189,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6580457956409331,
+    "dist_right": 1.841954204359067
+  },
+  {
+    "timestamp": "2026-03-18T13:45:13.045061",
+    "frame": 190,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4035606888677643,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:13.155738",
+    "frame": 191,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3113520737375852,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:13.265284",
+    "frame": 192,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4344034924215063,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:13.376047",
+    "frame": 193,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5203810699830345,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:13.486454",
+    "frame": 194,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8847083119547772,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:13.594930",
+    "frame": 195,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.2626448111708446,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:13.708135",
+    "frame": 196,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.1956341861195487,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:13.840382",
+    "frame": 197,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.585407352352921,
+    "dist_right": 0.9145926476470789
+  },
+  {
+    "timestamp": "2026-03-18T13:45:13.962714",
+    "frame": 198,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.6401956209121353,
+    "dist_right": 0.8598043790878643
+  },
+  {
+    "timestamp": "2026-03-18T13:45:14.085082",
+    "frame": 199,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.574039391416844,
+    "dist_right": 0.9259606085831559
+  },
+  {
+    "timestamp": "2026-03-18T13:45:14.196692",
+    "frame": 200,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.5577805065299213,
+    "dist_right": 0.9422194934700792
+  },
+  {
+    "timestamp": "2026-03-18T13:45:14.323726",
+    "frame": 201,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.4792083587636804,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:14.456226",
+    "frame": 202,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.032637212736276,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:14.572302",
+    "frame": 203,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7215017639833454,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:14.700005",
+    "frame": 204,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5820339921051587,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:14.821810",
+    "frame": 205,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.622736521515944,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:14.945518",
+    "frame": 206,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.839402544010139,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:15.056629",
+    "frame": 207,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9095283024959058,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:15.181476",
+    "frame": 208,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.0225019376266125,
+    "dist_right": 1.4774980623733875
+  },
+  {
+    "timestamp": "2026-03-18T13:45:15.290428",
+    "frame": 209,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9496290272967383,
+    "dist_right": 1.5503709727032617
+  },
+  {
+    "timestamp": "2026-03-18T13:45:15.399754",
+    "frame": 210,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.960035115808553,
+    "dist_right": 1.539964884191447
+  },
+  {
+    "timestamp": "2026-03-18T13:45:15.524379",
+    "frame": 211,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9057575873195076,
+    "dist_right": 1.5942424126804922
+  },
+  {
+    "timestamp": "2026-03-18T13:45:15.638125",
+    "frame": 212,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9251572677297852,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:15.767580",
+    "frame": 213,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.913090342562102,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:15.893911",
+    "frame": 214,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.774844329854258,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:16.010953",
+    "frame": 215,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5375582617129744,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:16.117599",
+    "frame": 216,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5667165073115241,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:16.229146",
+    "frame": 217,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7827345195204038,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:16.339125",
+    "frame": 218,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6216387570380995,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:16.458874",
+    "frame": 219,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.526127411943141,
+    "dist_right": 1.9738725880568593
+  },
+  {
+    "timestamp": "2026-03-18T13:45:16.577396",
+    "frame": 220,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4687209867148274,
+    "dist_right": 2.031279013285173
+  },
+  {
+    "timestamp": "2026-03-18T13:45:16.684834",
+    "frame": 221,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3851398918505038,
+    "dist_right": 2.1148601081494958
+  },
+  {
+    "timestamp": "2026-03-18T13:45:16.796361",
+    "frame": 222,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4104240868329292,
+    "dist_right": 2.089575913167071
+  },
+  {
+    "timestamp": "2026-03-18T13:45:16.905863",
+    "frame": 223,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2465667700136291,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:17.019142",
+    "frame": 224,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2014127572325237,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:17.128719",
+    "frame": 225,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.313760025978,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:17.248254",
+    "frame": 226,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4491933560171937,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:17.366824",
+    "frame": 227,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.711239163357777,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:17.475056",
+    "frame": 228,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7045937980025405,
+    "dist_right": 1.79540620199746
+  },
+  {
+    "timestamp": "2026-03-18T13:45:17.588287",
+    "frame": 229,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.754481899179283,
+    "dist_right": 1.7455181008207172
+  },
+  {
+    "timestamp": "2026-03-18T13:45:17.709291",
+    "frame": 230,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7368661888285333,
+    "dist_right": 1.7631338111714665
+  },
+  {
+    "timestamp": "2026-03-18T13:45:17.833300",
+    "frame": 231,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7076600201064138,
+    "dist_right": 1.7923399798935857
+  },
+  {
+    "timestamp": "2026-03-18T13:45:17.945532",
+    "frame": 232,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8489239856114041,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:18.058659",
+    "frame": 233,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6131899498973181,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:18.167690",
+    "frame": 234,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8723318670507518,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:18.278373",
+    "frame": 235,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7461981776738094,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:18.390567",
+    "frame": 236,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7241888432157666,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:18.497648",
+    "frame": 237,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6134430985476471,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:18.609292",
+    "frame": 238,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9794064841307832,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:18.715143",
+    "frame": 239,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9609586019679717,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:18.831358",
+    "frame": 240,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.888089868857614,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:18.941123",
+    "frame": 241,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0477464017288347,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:19.051281",
+    "frame": 242,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2571794075415939,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:19.160543",
+    "frame": 243,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6706578378925567,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:19.269881",
+    "frame": 244,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8076911587199767,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:19.400676",
+    "frame": 245,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7542901027701858,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:19.529880",
+    "frame": 246,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4707873566552345,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:19.644471",
+    "frame": 247,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6624609150506977,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:19.755072",
+    "frame": 248,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.789040672340645,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:19.877264",
+    "frame": 249,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7476149235981602,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:19.996445",
+    "frame": 250,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.748804916374915,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:20.116846",
+    "frame": 251,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7246665202855371,
+    "dist_right": 1.7753334797144633
+  },
+  {
+    "timestamp": "2026-03-18T13:45:20.219386",
+    "frame": 252,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5489039692237743,
+    "dist_right": 1.9510960307762255
+  },
+  {
+    "timestamp": "2026-03-18T13:45:20.337785",
+    "frame": 253,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7203259059186577,
+    "dist_right": 1.7796740940813427
+  },
+  {
+    "timestamp": "2026-03-18T13:45:20.448549",
+    "frame": 254,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4652809772862385,
+    "dist_right": 2.0347190227137615
+  },
+  {
+    "timestamp": "2026-03-18T13:45:20.558446",
+    "frame": 255,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0662956509644856,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:20.675277",
+    "frame": 256,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1171842724728176,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:20.795810",
+    "frame": 257,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.8749740734156478,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:20.920569",
+    "frame": 258,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0473366130693371,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:21.048647",
+    "frame": 259,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2050445176726197,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:21.171254",
+    "frame": 260,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4429933079076642,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:21.293163",
+    "frame": 261,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4468676419961444,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:21.404008",
+    "frame": 262,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4249720673573538,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:21.502938",
+    "frame": 263,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2713615414822759,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:21.607859",
+    "frame": 264,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.043607797160927,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:21.703641",
+    "frame": 265,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0779079057479783,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:21.811698",
+    "frame": 266,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9052373074918977,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:21.904484",
+    "frame": 267,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0276386720867563,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:21.999670",
+    "frame": 268,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.14741972521635,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:22.092596",
+    "frame": 269,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9919895297446056,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:22.191571",
+    "frame": 270,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1504824798248638,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:22.303273",
+    "frame": 271,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.8973751964864317,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:22.411914",
+    "frame": 272,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.8075065235255956,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:22.517820",
+    "frame": 273,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1610513871229033,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:22.625392",
+    "frame": 274,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9108136275189151,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:22.721276",
+    "frame": 275,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9973987490210356,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:22.844559",
+    "frame": 276,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1511728113372062,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:22.950009",
+    "frame": 277,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.8801540941340148,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:23.062064",
+    "frame": 278,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.8766833244823682,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:23.173987",
+    "frame": 279,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9838433364090109,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:23.287914",
+    "frame": 280,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0699832959850482,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:23.410440",
+    "frame": 281,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2748627222380013,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:23.537027",
+    "frame": 282,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.381657142847207,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:23.679434",
+    "frame": 283,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4280364212177756,
+    "dist_right": 2.0719635787822246
+  },
+  {
+    "timestamp": "2026-03-18T13:45:23.797977",
+    "frame": 284,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.328330405296991,
+    "dist_right": 2.171669594703009
+  },
+  {
+    "timestamp": "2026-03-18T13:45:23.904595",
+    "frame": 285,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.255707354635842,
+    "dist_right": 2.2442926453641583
+  },
+  {
+    "timestamp": "2026-03-18T13:45:24.018932",
+    "frame": 286,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1939414098906869,
+    "dist_right": 2.306058590109313
+  },
+  {
+    "timestamp": "2026-03-18T13:45:24.121479",
+    "frame": 287,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9448177749789826,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:24.234313",
+    "frame": 288,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.962510629453875,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:24.352991",
+    "frame": 289,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1545312887512769,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:24.459888",
+    "frame": 290,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1864384950062865,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:24.565864",
+    "frame": 291,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6938151114953903,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:24.673910",
+    "frame": 292,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.0229036611883644,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:24.780506",
+    "frame": 293,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.809035472716147,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:24.890217",
+    "frame": 294,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7702823515398365,
+    "dist_right": 1.7297176484601633
+  },
+  {
+    "timestamp": "2026-03-18T13:45:24.997444",
+    "frame": 295,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.684963945986701,
+    "dist_right": 1.8150360540132988
+  },
+  {
+    "timestamp": "2026-03-18T13:45:25.105689",
+    "frame": 296,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5767645631994243,
+    "dist_right": 1.9232354368005757
+  },
+  {
+    "timestamp": "2026-03-18T13:45:25.225464",
+    "frame": 297,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6234886352828164,
+    "dist_right": 1.8765113647171838
+  },
+  {
+    "timestamp": "2026-03-18T13:45:25.337664",
+    "frame": 298,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.57144422992575,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:25.437966",
+    "frame": 299,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.331785755945523,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:25.546849",
+    "frame": 300,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2005252504793256,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:25.655649",
+    "frame": 301,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3755068575403464,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:25.765135",
+    "frame": 302,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4736145370650098,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:25.882184",
+    "frame": 303,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5067846306964203,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:25.985699",
+    "frame": 304,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6926306154304038,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:26.097762",
+    "frame": 305,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9868610470731133,
+    "dist_right": 2.513138952926887
+  },
+  {
+    "timestamp": "2026-03-18T13:45:26.219763",
+    "frame": 306,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9021413483492005,
+    "dist_right": 2.5978586516507995
+  },
+  {
+    "timestamp": "2026-03-18T13:45:26.331124",
+    "frame": 307,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9119407335777097,
+    "dist_right": 2.5880592664222903
+  },
+  {
+    "timestamp": "2026-03-18T13:45:26.460893",
+    "frame": 308,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.8200782846322044,
+    "dist_right": 2.6799217153677954
+  },
+  {
+    "timestamp": "2026-03-18T13:45:26.582936",
+    "frame": 309,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1930887323918646,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:26.703585",
+    "frame": 310,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1098855050496064,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:26.817622",
+    "frame": 311,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1410197186170057,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:26.929841",
+    "frame": 312,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.401253740969265,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:27.040356",
+    "frame": 313,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5083105090026208,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:27.159660",
+    "frame": 314,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6641800167143763,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:27.277261",
+    "frame": 315,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7451786652303407,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:27.391084",
+    "frame": 316,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4840765432094725,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:27.516320",
+    "frame": 317,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4009208909563116,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:27.639285",
+    "frame": 318,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3238606670127482,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:27.750485",
+    "frame": 319,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.154963995289838,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:27.865762",
+    "frame": 320,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4303943279154243,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:27.988083",
+    "frame": 321,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3428452250263108,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:28.098910",
+    "frame": 322,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5372268165749776,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:28.223379",
+    "frame": 323,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.879115009542644,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:28.353123",
+    "frame": 324,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8379263773236838,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:28.473237",
+    "frame": 325,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8400641922941854,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:28.596469",
+    "frame": 326,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0788264449251415,
+    "dist_right": 2.4211735550748585
+  },
+  {
+    "timestamp": "2026-03-18T13:45:28.710762",
+    "frame": 327,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0103417743865462,
+    "dist_right": 2.4896582256134536
+  },
+  {
+    "timestamp": "2026-03-18T13:45:28.833565",
+    "frame": 328,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0694987382503558,
+    "dist_right": 2.4305012617496438
+  },
+  {
+    "timestamp": "2026-03-18T13:45:28.944679",
+    "frame": 329,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2546185684784725,
+    "dist_right": 2.2453814315215275
+  },
+  {
+    "timestamp": "2026-03-18T13:45:29.058713",
+    "frame": 330,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.101492439844594,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:29.192626",
+    "frame": 331,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.0449961076681236,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:29.312623",
+    "frame": 332,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9860175858299602,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:29.430180",
+    "frame": 333,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6912071942608289,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:29.543515",
+    "frame": 334,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8058896133036813,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:29.651291",
+    "frame": 335,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8262084705718507,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:29.765620",
+    "frame": 336,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.613601657769318,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:29.905373",
+    "frame": 337,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.235037510277419,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:30.019597",
+    "frame": 338,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.7434114623840872,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:30.143793",
+    "frame": 339,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.10838973660755656,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:30.269057",
+    "frame": 340,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": -0.3730355514359586,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:30.395885",
+    "frame": 341,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": -0.38734843781170764,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:30.513399",
+    "frame": 342,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": -0.1477652118201536,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:30.654559",
+    "frame": 343,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": -0.05694241810296614,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:30.792462",
+    "frame": 344,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.2637748550847507,
+    "dist_right": 3.2362251449152497
+  },
+  {
+    "timestamp": "2026-03-18T13:45:30.924517",
+    "frame": 345,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.40763559507753666,
+    "dist_right": 3.092364404922463
+  },
+  {
+    "timestamp": "2026-03-18T13:45:31.050066",
+    "frame": 346,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.5183071769313922,
+    "dist_right": 2.981692823068608
+  },
+  {
+    "timestamp": "2026-03-18T13:45:31.176262",
+    "frame": 347,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6959511838151122,
+    "dist_right": 1.8040488161848878
+  },
+  {
+    "timestamp": "2026-03-18T13:45:31.300716",
+    "frame": 348,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3215036249093461,
+    "dist_right": 2.178496375090654
+  },
+  {
+    "timestamp": "2026-03-18T13:45:31.422563",
+    "frame": 349,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1744005250074534,
+    "dist_right": 2.3255994749925466
+  },
+  {
+    "timestamp": "2026-03-18T13:45:31.532939",
+    "frame": 350,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8899741053010857,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:31.652220",
+    "frame": 351,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.7323358694376041,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:31.769168",
+    "frame": 352,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0466821764333694,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:31.890048",
+    "frame": 353,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9669198784718603,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:32.002773",
+    "frame": 354,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9779459587331064,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:32.124206",
+    "frame": 355,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.949064222114942,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:32.235480",
+    "frame": 356,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.017597399678007,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:32.346359",
+    "frame": 357,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.185059030452423,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:32.470519",
+    "frame": 358,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6821907839505998,
+    "dist_right": 1.8178092160494
+  },
+  {
+    "timestamp": "2026-03-18T13:45:32.582160",
+    "frame": 359,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7209902853288073,
+    "dist_right": 1.7790097146711927
+  },
+  {
+    "timestamp": "2026-03-18T13:45:32.704769",
+    "frame": 360,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6416434351911275,
+    "dist_right": 1.8583565648088722
+  },
+  {
+    "timestamp": "2026-03-18T13:45:32.817070",
+    "frame": 361,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7445613139766167,
+    "dist_right": 1.7554386860233833
+  },
+  {
+    "timestamp": "2026-03-18T13:45:32.940525",
+    "frame": 362,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2381258099959216,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:33.051998",
+    "frame": 363,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2672826181217587,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:33.162702",
+    "frame": 364,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2883127089786246,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:33.282381",
+    "frame": 365,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.007320476246699,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:33.403018",
+    "frame": 366,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1361072051811707,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:33.524527",
+    "frame": 367,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1650868711032991,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:33.636239",
+    "frame": 368,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5175666406988626,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:33.754503",
+    "frame": 369,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3122019691939664,
+    "dist_right": 2.187798030806033
+  },
+  {
+    "timestamp": "2026-03-18T13:45:33.869826",
+    "frame": 370,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3435708319031796,
+    "dist_right": 2.1564291680968206
+  },
+  {
+    "timestamp": "2026-03-18T13:45:33.987806",
+    "frame": 371,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.460790050027915,
+    "dist_right": 2.039209949972085
+  },
+  {
+    "timestamp": "2026-03-18T13:45:34.110161",
+    "frame": 372,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3828370761003077,
+    "dist_right": 2.1171629238996923
+  },
+  {
+    "timestamp": "2026-03-18T13:45:34.235303",
+    "frame": 373,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8064341775810004,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:34.357642",
+    "frame": 374,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.691138460526502,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:34.468748",
+    "frame": 375,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.34972780932229,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:34.576936",
+    "frame": 376,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2577353951128298,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:34.687258",
+    "frame": 377,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0591991646825627,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:34.797448",
+    "frame": 378,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2493797377928935,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:34.916325",
+    "frame": 379,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.7425083122998712,
+    "dist_right": 0.7574916877001288
+  },
+  {
+    "timestamp": "2026-03-18T13:45:35.039972",
+    "frame": 380,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.677843548031874,
+    "dist_right": 0.8221564519681258
+  },
+  {
+    "timestamp": "2026-03-18T13:45:35.152137",
+    "frame": 381,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.75095458858471,
+    "dist_right": 0.7490454114152899
+  },
+  {
+    "timestamp": "2026-03-18T13:45:35.276950",
+    "frame": 382,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.730375162900866,
+    "dist_right": 0.7696248370991335
+  },
+  {
+    "timestamp": "2026-03-18T13:45:35.387257",
+    "frame": 383,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.314732209397717,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:35.502062",
+    "frame": 384,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.381787740830223,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:35.630195",
+    "frame": 385,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1708604389285886,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:35.748265",
+    "frame": 386,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2766148947965492,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:35.867330",
+    "frame": 387,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3193989997777889,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:35.982117",
+    "frame": 388,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3727259342490739,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:36.090631",
+    "frame": 389,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4426946752075145,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:36.212877",
+    "frame": 390,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8223646330127077,
+    "dist_right": 1.6776353669872923
+  },
+  {
+    "timestamp": "2026-03-18T13:45:36.331192",
+    "frame": 391,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3522002340767418,
+    "dist_right": 2.147799765923258
+  },
+  {
+    "timestamp": "2026-03-18T13:45:36.458072",
+    "frame": 392,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3517154902936326,
+    "dist_right": 2.1482845097063676
+  },
+  {
+    "timestamp": "2026-03-18T13:45:36.577980",
+    "frame": 393,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4502778521627437,
+    "dist_right": 2.0497221478372563
+  },
+  {
+    "timestamp": "2026-03-18T13:45:36.678219",
+    "frame": 394,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0246221172221792,
+    "dist_right": 2.475377882777821
+  },
+  {
+    "timestamp": "2026-03-18T13:45:36.785378",
+    "frame": 395,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.236756498587375,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:36.906994",
+    "frame": 396,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.221565070117283,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:37.019837",
+    "frame": 397,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0789975431280563,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:37.144022",
+    "frame": 398,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1629996295607494,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:37.270924",
+    "frame": 399,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2682311992772175,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:37.393880",
+    "frame": 400,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.317899692969409,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:37.504593",
+    "frame": 401,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 3.2883717511054833,
+    "dist_right": 0.211628248894517
+  },
+  {
+    "timestamp": "2026-03-18T13:45:37.612697",
+    "frame": 402,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.339070183187184,
+    "dist_right": 2.160929816812816
+  },
+  {
+    "timestamp": "2026-03-18T13:45:37.718446",
+    "frame": 403,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2958317640668158,
+    "dist_right": 2.2041682359331842
+  },
+  {
+    "timestamp": "2026-03-18T13:45:37.831819",
+    "frame": 404,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2686812053631717,
+    "dist_right": 2.2313187946368283
+  },
+  {
+    "timestamp": "2026-03-18T13:45:37.946290",
+    "frame": 405,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.9529138598343211,
+    "dist_right": 2.547086140165679
+  },
+  {
+    "timestamp": "2026-03-18T13:45:38.070037",
+    "frame": 406,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.1916831766339768,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:38.178729",
+    "frame": 407,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2331943845640208,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:38.287054",
+    "frame": 408,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3860801732015864,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:38.396682",
+    "frame": 409,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2442528212713055,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:38.514952",
+    "frame": 410,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3143937171912086,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:38.634844",
+    "frame": 411,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6707834388942504,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:38.755187",
+    "frame": 412,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5391514833195388,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:38.866743",
+    "frame": 413,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4696301741669495,
+    "dist_right": 2.0303698258330503
+  },
+  {
+    "timestamp": "2026-03-18T13:45:38.976343",
+    "frame": 414,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5495262472434845,
+    "dist_right": 1.9504737527565157
+  },
+  {
+    "timestamp": "2026-03-18T13:45:39.089993",
+    "frame": 415,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4958673611053959,
+    "dist_right": 2.004132638894604
+  },
+  {
+    "timestamp": "2026-03-18T13:45:39.219717",
+    "frame": 416,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4895970388881108,
+    "dist_right": 2.010402961111889
+  },
+  {
+    "timestamp": "2026-03-18T13:45:39.344064",
+    "frame": 417,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.249842720501318,
+    "dist_right": 2.250157279498682
+  },
+  {
+    "timestamp": "2026-03-18T13:45:39.460897",
+    "frame": 418,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5105354373697433,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:39.569450",
+    "frame": 419,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4668412604578887,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:39.680979",
+    "frame": 420,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7474874000004095,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:39.791483",
+    "frame": 421,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.803308447460303,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:39.900192",
+    "frame": 422,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.885172609255176,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:40.020373",
+    "frame": 423,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.7444116797973666,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:40.139214",
+    "frame": 424,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4855482509896993,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:40.266153",
+    "frame": 425,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.399091640612067,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:40.388844",
+    "frame": 426,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0243284914926125,
+    "dist_right": 2.4756715085073875
+  },
+  {
+    "timestamp": "2026-03-18T13:45:40.515460",
+    "frame": 427,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.8334466162751902,
+    "dist_right": 2.66655338372481
+  },
+  {
+    "timestamp": "2026-03-18T13:45:40.637952",
+    "frame": 428,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.815768722664817,
+    "dist_right": 2.684231277335183
+  },
+  {
+    "timestamp": "2026-03-18T13:45:40.769575",
+    "frame": 429,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.7529902394793228,
+    "dist_right": 2.747009760520677
+  },
+  {
+    "timestamp": "2026-03-18T13:45:40.889081",
+    "frame": 430,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0265182067854017,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:41.014733",
+    "frame": 431,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.262410375092652,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:41.126381",
+    "frame": 432,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.2939499276303905,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:41.250604",
+    "frame": 433,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4468484363434009,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:41.375953",
+    "frame": 434,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.263397287259374,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:41.489851",
+    "frame": 435,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4281210728245337,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:41.626285",
+    "frame": 436,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.6582504452476112,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:41.743186",
+    "frame": 437,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.551018084151479,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:41.871281",
+    "frame": 438,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.5886744498302385,
+    "dist_right": 1.9113255501697615
+  },
+  {
+    "timestamp": "2026-03-18T13:45:41.994468",
+    "frame": 439,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 2.544058861481831,
+    "dist_right": 0.955941138518169
+  },
+  {
+    "timestamp": "2026-03-18T13:45:42.123464",
+    "frame": 440,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8040925176999807,
+    "dist_right": 1.69590748230002
+  },
+  {
+    "timestamp": "2026-03-18T13:45:42.244222",
+    "frame": 441,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.9562393833681968,
+    "dist_right": 1.5437606166318032
+  },
+  {
+    "timestamp": "2026-03-18T13:45:42.370043",
+    "frame": 442,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.8527266514521306,
+    "dist_right": 1.6472733485478699
+  },
+  {
+    "timestamp": "2026-03-18T13:45:42.497276",
+    "frame": 443,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.4658751342282206,
+    "dist_right": 2.034124865771779
+  },
+  {
+    "timestamp": "2026-03-18T13:45:42.622170",
+    "frame": 444,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.3197329111621097,
+    "dist_right": 2.1802670888378906
+  },
+  {
+    "timestamp": "2026-03-18T13:45:42.745062",
+    "frame": 445,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.434258529266324,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:42.852958",
+    "frame": 446,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0116425966323954,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:42.956874",
+    "frame": 447,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.0486425032186988,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:43.073024",
+    "frame": 448,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 0.2853438170908004,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:43.181339",
+    "frame": 449,
+    "left_invasions": 0,
+    "right_invasions": 0,
+    "dist_left": 1.61422794257859,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:43.283645",
+    "frame": 450,
+    "left_invasions": 0,
+    "right_invasions": 1,
+    "dist_left": 3.323438925709266,
+    "dist_right": -6.823438925709266
+  },
+  {
+    "timestamp": "2026-03-18T13:45:43.389360",
+    "frame": 451,
+    "left_invasions": 0,
+    "right_invasions": 1,
+    "dist_left": 8.265736315622856,
+    "dist_right": -11.765736315622856
+  },
+  {
+    "timestamp": "2026-03-18T13:45:43.506221",
+    "frame": 452,
+    "left_invasions": 0,
+    "right_invasions": 1,
+    "dist_left": 3.735858002141476,
+    "dist_right": -7.235858002141476
+  },
+  {
+    "timestamp": "2026-03-18T13:45:43.614554",
+    "frame": 453,
+    "left_invasions": 0,
+    "right_invasions": 1,
+    "dist_left": 3.1924799984923533,
+    "dist_right": 0.3075200015076466
+  },
+  {
+    "timestamp": "2026-03-18T13:45:43.723182",
+    "frame": 454,
+    "left_invasions": 0,
+    "right_invasions": 2,
+    "dist_left": 4.688830565822831,
+    "dist_right": -1.1888305658228304
+  },
+  {
+    "timestamp": "2026-03-18T13:45:43.827971",
+    "frame": 455,
+    "left_invasions": 0,
+    "right_invasions": 2,
+    "dist_left": 4.867443656925343,
+    "dist_right": -1.3674436569253428
+  },
+  {
+    "timestamp": "2026-03-18T13:45:43.928717",
+    "frame": 456,
+    "left_invasions": 0,
+    "right_invasions": 2,
+    "dist_left": 141.9755659922432,
+    "dist_right": -145.4755659922432
+  },
+  {
+    "timestamp": "2026-03-18T13:45:44.049232",
+    "frame": 457,
+    "left_invasions": 1,
+    "right_invasions": 2,
+    "dist_left": -14.798479143596014,
+    "dist_right": 11.298479143596014
+  },
+  {
+    "timestamp": "2026-03-18T13:45:44.156393",
+    "frame": 458,
+    "left_invasions": 1,
+    "right_invasions": 2,
+    "dist_left": 2.1867529178086063,
+    "dist_right": 1.313247082191394
+  },
+  {
+    "timestamp": "2026-03-18T13:45:44.273458",
+    "frame": 459,
+    "left_invasions": 1,
+    "right_invasions": 2,
+    "dist_left": 2.1867529178086063,
+    "dist_right": 1.313247082191394
+  },
+  {
+    "timestamp": "2026-03-18T13:45:44.389046",
+    "frame": 460,
+    "left_invasions": 1,
+    "right_invasions": 2,
+    "dist_left": 1.6450248303931327,
+    "dist_right": 1.8549751696068675
+  },
+  {
+    "timestamp": "2026-03-18T13:45:44.497326",
+    "frame": 461,
+    "left_invasions": 1,
+    "right_invasions": 2,
+    "dist_left": 1.6817524990305739,
+    "dist_right": 1.818247500969426
+  },
+  {
+    "timestamp": "2026-03-18T13:45:44.619018",
+    "frame": 462,
+    "left_invasions": 1,
+    "right_invasions": 2,
+    "dist_left": 2.4295309086447845,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:44.749983",
+    "frame": 463,
+    "left_invasions": 1,
+    "right_invasions": 2,
+    "dist_left": 2.4295309086447845,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:44.880284",
+    "frame": 464,
+    "left_invasions": 1,
+    "right_invasions": 2,
+    "dist_left": 2.4295309086447845,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:44.997687",
+    "frame": 465,
+    "left_invasions": 1,
+    "right_invasions": 2,
+    "dist_left": 2.4295309086447845,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:45.114091",
+    "frame": 466,
+    "left_invasions": 1,
+    "right_invasions": 2,
+    "dist_left": null,
+    "dist_right": 0.13176846693265987
+  },
+  {
+    "timestamp": "2026-03-18T13:45:45.239355",
+    "frame": 467,
+    "left_invasions": 1,
+    "right_invasions": 2,
+    "dist_left": 2.663519740931941,
+    "dist_right": 0.836480259068059
+  },
+  {
+    "timestamp": "2026-03-18T13:45:45.363629",
+    "frame": 468,
+    "left_invasions": 1,
+    "right_invasions": 2,
+    "dist_left": 2.714687456341955,
+    "dist_right": 0.785312543658045
+  },
+  {
+    "timestamp": "2026-03-18T13:45:45.494426",
+    "frame": 469,
+    "left_invasions": 1,
+    "right_invasions": 2,
+    "dist_left": 2.759134549140243,
+    "dist_right": 0.7408654508597572
+  },
+  {
+    "timestamp": "2026-03-18T13:45:45.626804",
+    "frame": 470,
+    "left_invasions": 1,
+    "right_invasions": 2,
+    "dist_left": 2.6948593679822426,
+    "dist_right": 0.8051406320177575
+  },
+  {
+    "timestamp": "2026-03-18T13:45:45.747809",
+    "frame": 471,
+    "left_invasions": 1,
+    "right_invasions": 2,
+    "dist_left": 3.3678584799607516,
+    "dist_right": 0.13214152003924842
+  },
+  {
+    "timestamp": "2026-03-18T13:45:45.877348",
+    "frame": 472,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 4.104458494200485,
+    "dist_right": -0.6044584942004856
+  },
+  {
+    "timestamp": "2026-03-18T13:45:45.997490",
+    "frame": 473,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 4.113524267255714,
+    "dist_right": -0.6135242672557146
+  },
+  {
+    "timestamp": "2026-03-18T13:45:46.124090",
+    "frame": 474,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 6.488155274310036,
+    "dist_right": -2.988155274310036
+  },
+  {
+    "timestamp": "2026-03-18T13:45:46.251769",
+    "frame": 475,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 4.739553348167399,
+    "dist_right": -1.2395533481673984
+  },
+  {
+    "timestamp": "2026-03-18T13:45:46.375766",
+    "frame": 476,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.3555058746307755,
+    "dist_right": 2.1444941253692247
+  },
+  {
+    "timestamp": "2026-03-18T13:45:46.501812",
+    "frame": 477,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.3246150455295198,
+    "dist_right": 2.17538495447048
+  },
+  {
+    "timestamp": "2026-03-18T13:45:46.626894",
+    "frame": 478,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.2254322968706652,
+    "dist_right": 2.2745677031293345
+  },
+  {
+    "timestamp": "2026-03-18T13:45:46.750942",
+    "frame": 479,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.453539308103196,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:46.877998",
+    "frame": 480,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.224225542822161,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:47.015348",
+    "frame": 481,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.827436373582833,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:47.150768",
+    "frame": 482,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.7938059019139585,
+    "dist_right": 1.7061940980860415
+  },
+  {
+    "timestamp": "2026-03-18T13:45:47.278408",
+    "frame": 483,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": 2.4574211774975647
+  },
+  {
+    "timestamp": "2026-03-18T13:45:47.402839",
+    "frame": 484,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": 1.8361986337379228
+  },
+  {
+    "timestamp": "2026-03-18T13:45:47.520025",
+    "frame": 485,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": 1.8361986337379228
+  },
+  {
+    "timestamp": "2026-03-18T13:45:47.644861",
+    "frame": 486,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": 1.8467551549340533
+  },
+  {
+    "timestamp": "2026-03-18T13:45:47.769341",
+    "frame": 487,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": 1.8467551549340533
+  },
+  {
+    "timestamp": "2026-03-18T13:45:47.901407",
+    "frame": 488,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:48.017550",
+    "frame": 489,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:48.130016",
+    "frame": 490,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:48.257917",
+    "frame": 491,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": 1.9102706984942839
+  },
+  {
+    "timestamp": "2026-03-18T13:45:48.391008",
+    "frame": 492,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": 1.908581631500455
+  },
+  {
+    "timestamp": "2026-03-18T13:45:48.507266",
+    "frame": 493,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": 1.9248504716644788
+  },
+  {
+    "timestamp": "2026-03-18T13:45:48.636298",
+    "frame": 494,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": 1.9125422744874498
+  },
+  {
+    "timestamp": "2026-03-18T13:45:48.754000",
+    "frame": 495,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": 1.9152243953751247
+  },
+  {
+    "timestamp": "2026-03-18T13:45:48.884653",
+    "frame": 496,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": 1.8697555716252525
+  },
+  {
+    "timestamp": "2026-03-18T13:45:49.020141",
+    "frame": 497,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.2893795279925668,
+    "dist_right": 2.2106204720074336
+  },
+  {
+    "timestamp": "2026-03-18T13:45:49.153694",
+    "frame": 498,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.2449619174516633,
+    "dist_right": 2.2550380825483365
+  },
+  {
+    "timestamp": "2026-03-18T13:45:49.274925",
+    "frame": 499,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.189708647496394,
+    "dist_right": 2.310291352503606
+  },
+  {
+    "timestamp": "2026-03-18T13:45:49.400460",
+    "frame": 500,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.1359871792033172,
+    "dist_right": 2.3640128207966824
+  },
+  {
+    "timestamp": "2026-03-18T13:45:49.527917",
+    "frame": 501,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.1013399874655447,
+    "dist_right": 2.3986600125344553
+  },
+  {
+    "timestamp": "2026-03-18T13:45:49.652803",
+    "frame": 502,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 0.9679059686204594,
+    "dist_right": 2.5320940313795406
+  },
+  {
+    "timestamp": "2026-03-18T13:45:49.775355",
+    "frame": 503,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 0.7103043575936222,
+    "dist_right": 2.7896956424063784
+  },
+  {
+    "timestamp": "2026-03-18T13:45:49.900120",
+    "frame": 504,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 0.45276607093702914,
+    "dist_right": 3.047233929062971
+  },
+  {
+    "timestamp": "2026-03-18T13:45:50.025372",
+    "frame": 505,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:50.152399",
+    "frame": 506,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.6539145426637472,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:50.284384",
+    "frame": 507,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.106378458924672,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:50.406809",
+    "frame": 508,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.9297759460061803,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:50.527240",
+    "frame": 509,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.0684607793582614,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:50.654263",
+    "frame": 510,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.0656327939834025,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:50.781014",
+    "frame": 511,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.056414548624313,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:50.913746",
+    "frame": 512,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.0497418374717484,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:51.030525",
+    "frame": 513,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.0709964784347001,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:51.159490",
+    "frame": 514,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.1668299767705588,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:51.283986",
+    "frame": 515,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.1226780761456852,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:51.407984",
+    "frame": 516,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.6796360023129047,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:51.539423",
+    "frame": 517,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.708281128682111,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:51.670625",
+    "frame": 518,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.6579179355086884,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:51.794515",
+    "frame": 519,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.5751533572943694,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:51.920222",
+    "frame": 520,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.6468231770431732,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:52.045176",
+    "frame": 521,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.5696554143881725,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:52.174772",
+    "frame": 522,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.6167923523768726,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:52.301140",
+    "frame": 523,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.6226962431691527,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:52.432306",
+    "frame": 524,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.5848376279109015,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:45:52.561288",
+    "frame": 525,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 0.9925849793108069,
+    "dist_right": 2.507415020689193
+  },
+  {
+    "timestamp": "2026-03-18T13:45:52.675124",
+    "frame": 526,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.550306575718795,
+    "dist_right": 1.949693424281205
+  },
+  {
+    "timestamp": "2026-03-18T13:45:52.799151",
+    "frame": 527,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.659777888138704,
+    "dist_right": 1.8402221118612958
+  },
+  {
+    "timestamp": "2026-03-18T13:45:52.911178",
+    "frame": 528,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.8502011454073224,
+    "dist_right": 1.6497988545926774
+  },
+  {
+    "timestamp": "2026-03-18T13:45:53.033393",
+    "frame": 529,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.9332850605072736,
+    "dist_right": 1.5667149394927264
+  },
+  {
+    "timestamp": "2026-03-18T13:45:53.157291",
+    "frame": 530,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.0077311261736646,
+    "dist_right": 1.4922688738263354
+  },
+  {
+    "timestamp": "2026-03-18T13:45:53.286014",
+    "frame": 531,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.1076395195840867,
+    "dist_right": 1.392360480415913
+  },
+  {
+    "timestamp": "2026-03-18T13:45:53.412175",
+    "frame": 532,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.2655459205598896,
+    "dist_right": 1.2344540794401107
+  },
+  {
+    "timestamp": "2026-03-18T13:45:53.538108",
+    "frame": 533,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.5553881488600707,
+    "dist_right": 0.9446118511399296
+  },
+  {
+    "timestamp": "2026-03-18T13:45:53.657725",
+    "frame": 534,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.6369197917282006,
+    "dist_right": 0.8630802082717997
+  },
+  {
+    "timestamp": "2026-03-18T13:45:53.786650",
+    "frame": 535,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.7920281139555354,
+    "dist_right": 0.7079718860444645
+  },
+  {
+    "timestamp": "2026-03-18T13:45:53.910985",
+    "frame": 536,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.47773356458977,
+    "dist_right": 1.0222664354102302
+  },
+  {
+    "timestamp": "2026-03-18T13:45:54.039752",
+    "frame": 537,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.213636764480868,
+    "dist_right": 1.2863632355191315
+  },
+  {
+    "timestamp": "2026-03-18T13:45:54.166336",
+    "frame": 538,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.0799645822528228,
+    "dist_right": 1.4200354177471772
+  },
+  {
+    "timestamp": "2026-03-18T13:45:54.289006",
+    "frame": 539,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.7956159917807133,
+    "dist_right": 1.704384008219287
+  },
+  {
+    "timestamp": "2026-03-18T13:45:54.413691",
+    "frame": 540,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.8332912883073471,
+    "dist_right": 1.666708711692653
+  },
+  {
+    "timestamp": "2026-03-18T13:45:54.540908",
+    "frame": 541,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.8652996642906698,
+    "dist_right": 1.6347003357093304
+  },
+  {
+    "timestamp": "2026-03-18T13:45:54.663094",
+    "frame": 542,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.1375736189570547,
+    "dist_right": 1.362426381042945
+  },
+  {
+    "timestamp": "2026-03-18T13:45:54.792071",
+    "frame": 543,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.2556023458097365,
+    "dist_right": 1.2443976541902637
+  },
+  {
+    "timestamp": "2026-03-18T13:45:54.918875",
+    "frame": 544,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.355881921320598,
+    "dist_right": 1.1441180786794016
+  },
+  {
+    "timestamp": "2026-03-18T13:45:55.043118",
+    "frame": 545,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.4409123643975694,
+    "dist_right": 1.0590876356024304
+  },
+  {
+    "timestamp": "2026-03-18T13:45:55.168581",
+    "frame": 546,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.54023307803295,
+    "dist_right": 0.9597669219670503
+  },
+  {
+    "timestamp": "2026-03-18T13:45:55.295813",
+    "frame": 547,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.5949361836078824,
+    "dist_right": 0.9050638163921176
+  },
+  {
+    "timestamp": "2026-03-18T13:45:55.419089",
+    "frame": 548,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.405970566583865,
+    "dist_right": 1.0940294334161347
+  },
+  {
+    "timestamp": "2026-03-18T13:45:55.531120",
+    "frame": 549,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.4334335048296354,
+    "dist_right": 1.0665664951703646
+  },
+  {
+    "timestamp": "2026-03-18T13:45:55.653055",
+    "frame": 550,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.3984199079345854,
+    "dist_right": 1.1015800920654146
+  },
+  {
+    "timestamp": "2026-03-18T13:45:55.779180",
+    "frame": 551,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.2395646142714303,
+    "dist_right": 1.2604353857285702
+  },
+  {
+    "timestamp": "2026-03-18T13:45:55.902178",
+    "frame": 552,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.288685696735843,
+    "dist_right": 1.2113143032641571
+  },
+  {
+    "timestamp": "2026-03-18T13:45:56.027118",
+    "frame": 553,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.4483548057030107,
+    "dist_right": 1.051645194296989
+  },
+  {
+    "timestamp": "2026-03-18T13:45:56.138422",
+    "frame": 554,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.93767039074088,
+    "dist_right": 1.56232960925912
+  },
+  {
+    "timestamp": "2026-03-18T13:45:56.262691",
+    "frame": 555,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.128275073219587,
+    "dist_right": 1.3717249267804126
+  },
+  {
+    "timestamp": "2026-03-18T13:45:56.378623",
+    "frame": 556,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.045478856621671,
+    "dist_right": 1.4545211433783287
+  },
+  {
+    "timestamp": "2026-03-18T13:45:56.500186",
+    "frame": 557,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.00604443061048,
+    "dist_right": 1.4939555693895201
+  },
+  {
+    "timestamp": "2026-03-18T13:45:56.617392",
+    "frame": 558,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.8086074443305264,
+    "dist_right": 1.6913925556694736
+  },
+  {
+    "timestamp": "2026-03-18T13:45:56.738971",
+    "frame": 559,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.0360668011526344,
+    "dist_right": 2.463933198847366
+  },
+  {
+    "timestamp": "2026-03-18T13:45:56.873622",
+    "frame": 560,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 0.5744430535243471,
+    "dist_right": 2.925556946475653
+  },
+  {
+    "timestamp": "2026-03-18T13:45:56.993210",
+    "frame": 561,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 0.7060378708826966,
+    "dist_right": 2.793962129117303
+  },
+  {
+    "timestamp": "2026-03-18T13:45:57.131356",
+    "frame": 562,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.2053709567106934,
+    "dist_right": 2.2946290432893064
+  },
+  {
+    "timestamp": "2026-03-18T13:45:57.258353",
+    "frame": 563,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.4851764305168864,
+    "dist_right": 2.014823569483114
+  },
+  {
+    "timestamp": "2026-03-18T13:45:57.380798",
+    "frame": 564,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.4673257065443237,
+    "dist_right": 1.0326742934556765
+  },
+  {
+    "timestamp": "2026-03-18T13:45:57.508794",
+    "frame": 565,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.4292069942694456,
+    "dist_right": 1.0707930057305544
+  },
+  {
+    "timestamp": "2026-03-18T13:45:57.631484",
+    "frame": 566,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.081555281533555,
+    "dist_right": 1.4184447184664448
+  },
+  {
+    "timestamp": "2026-03-18T13:45:57.755202",
+    "frame": 567,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": null,
+    "dist_right": 1.726694593491584
+  },
+  {
+    "timestamp": "2026-03-18T13:45:57.875124",
+    "frame": 568,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.0878977015790148,
+    "dist_right": 2.4121022984209852
+  },
+  {
+    "timestamp": "2026-03-18T13:45:58.000801",
+    "frame": 569,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.7381106546453686,
+    "dist_right": 1.7618893453546312
+  },
+  {
+    "timestamp": "2026-03-18T13:45:58.115436",
+    "frame": 570,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.5957944406604374,
+    "dist_right": 1.9042055593395624
+  },
+  {
+    "timestamp": "2026-03-18T13:45:58.216677",
+    "frame": 571,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.2643782989470314,
+    "dist_right": 2.235621701052968
+  },
+  {
+    "timestamp": "2026-03-18T13:45:58.321927",
+    "frame": 572,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.3659265613090528,
+    "dist_right": 2.134073438690947
+  },
+  {
+    "timestamp": "2026-03-18T13:45:58.441108",
+    "frame": 573,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.413038479020467,
+    "dist_right": 2.086961520979533
+  },
+  {
+    "timestamp": "2026-03-18T13:45:58.569281",
+    "frame": 574,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.536111498018815,
+    "dist_right": 1.9638885019811847
+  },
+  {
+    "timestamp": "2026-03-18T13:45:58.686155",
+    "frame": 575,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.5285496477383758,
+    "dist_right": 1.9714503522616245
+  },
+  {
+    "timestamp": "2026-03-18T13:45:58.808801",
+    "frame": 576,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.9533795339968547,
+    "dist_right": 1.5466204660031453
+  },
+  {
+    "timestamp": "2026-03-18T13:45:58.921521",
+    "frame": 577,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.499772988862762,
+    "dist_right": 2.000227011137238
+  },
+  {
+    "timestamp": "2026-03-18T13:45:59.046001",
+    "frame": 578,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.671375374471478,
+    "dist_right": 1.828624625528522
+  },
+  {
+    "timestamp": "2026-03-18T13:45:59.169959",
+    "frame": 579,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.646698739160732,
+    "dist_right": 1.8533012608392683
+  },
+  {
+    "timestamp": "2026-03-18T13:45:59.283815",
+    "frame": 580,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.56933047681104,
+    "dist_right": 1.9306695231889597
+  },
+  {
+    "timestamp": "2026-03-18T13:45:59.405154",
+    "frame": 581,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.616638443090544,
+    "dist_right": 1.883361556909456
+  },
+  {
+    "timestamp": "2026-03-18T13:45:59.515922",
+    "frame": 582,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.7152045435993977,
+    "dist_right": 1.7847954564006026
+  },
+  {
+    "timestamp": "2026-03-18T13:45:59.626093",
+    "frame": 583,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.7919692836931456,
+    "dist_right": 1.7080307163068544
+  },
+  {
+    "timestamp": "2026-03-18T13:45:59.732083",
+    "frame": 584,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.212215245719141,
+    "dist_right": 1.2877847542808594
+  },
+  {
+    "timestamp": "2026-03-18T13:45:59.852460",
+    "frame": 585,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.0679124550574886,
+    "dist_right": 2.4320875449425112
+  },
+  {
+    "timestamp": "2026-03-18T13:45:59.972483",
+    "frame": 586,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.0793236619382174,
+    "dist_right": 2.420676338061783
+  },
+  {
+    "timestamp": "2026-03-18T13:46:00.101583",
+    "frame": 587,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 0.6584079029547454,
+    "dist_right": 2.8415920970452544
+  },
+  {
+    "timestamp": "2026-03-18T13:46:00.219549",
+    "frame": 588,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 0.9881219649636676,
+    "dist_right": 2.5118780350363323
+  },
+  {
+    "timestamp": "2026-03-18T13:46:00.322235",
+    "frame": 589,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.487180792769534,
+    "dist_right": 2.0128192072304665
+  },
+  {
+    "timestamp": "2026-03-18T13:46:00.431584",
+    "frame": 590,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.8412218451382685,
+    "dist_right": 1.6587781548617315
+  },
+  {
+    "timestamp": "2026-03-18T13:46:00.526201",
+    "frame": 591,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.8071864140798648,
+    "dist_right": 1.6928135859201354
+  },
+  {
+    "timestamp": "2026-03-18T13:46:00.635175",
+    "frame": 592,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.6923005909538391,
+    "dist_right": 1.8076994090461609
+  },
+  {
+    "timestamp": "2026-03-18T13:46:00.742533",
+    "frame": 593,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.54768468841757,
+    "dist_right": 1.9523153115824299
+  },
+  {
+    "timestamp": "2026-03-18T13:46:00.842277",
+    "frame": 594,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.4556976113482285,
+    "dist_right": 2.0443023886517717
+  },
+  {
+    "timestamp": "2026-03-18T13:46:00.937796",
+    "frame": 595,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.4332639589436833,
+    "dist_right": 2.0667360410563163
+  },
+  {
+    "timestamp": "2026-03-18T13:46:01.030368",
+    "frame": 596,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.2625882870279985,
+    "dist_right": 2.2374117129720017
+  },
+  {
+    "timestamp": "2026-03-18T13:46:01.126464",
+    "frame": 597,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.3944141189339667,
+    "dist_right": 2.1055858810660335
+  },
+  {
+    "timestamp": "2026-03-18T13:46:01.236887",
+    "frame": 598,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.0755894495127551,
+    "dist_right": 2.4244105504872446
+  },
+  {
+    "timestamp": "2026-03-18T13:46:01.347625",
+    "frame": 599,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 0.9315028194673162,
+    "dist_right": 2.568497180532684
+  },
+  {
+    "timestamp": "2026-03-18T13:46:01.454744",
+    "frame": 600,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 0.9640410666416058,
+    "dist_right": 2.535958933358394
+  },
+  {
+    "timestamp": "2026-03-18T13:46:01.556363",
+    "frame": 601,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.1096713067962716,
+    "dist_right": 2.3903286932037284
+  },
+  {
+    "timestamp": "2026-03-18T13:46:01.659416",
+    "frame": 602,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.897013151230822,
+    "dist_right": 1.6029868487691779
+  },
+  {
+    "timestamp": "2026-03-18T13:46:01.756210",
+    "frame": 603,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.6090379217004018,
+    "dist_right": 1.890962078299598
+  },
+  {
+    "timestamp": "2026-03-18T13:46:01.848969",
+    "frame": 604,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.58765764953113,
+    "dist_right": 1.9123423504688704
+  },
+  {
+    "timestamp": "2026-03-18T13:46:01.956213",
+    "frame": 605,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 0.9559401360819062,
+    "dist_right": 2.544059863918094
+  },
+  {
+    "timestamp": "2026-03-18T13:46:02.060905",
+    "frame": 606,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 0.8784680646849817,
+    "dist_right": 2.6215319353150184
+  },
+  {
+    "timestamp": "2026-03-18T13:46:02.166448",
+    "frame": 607,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.0942363560436268,
+    "dist_right": 2.4057636439563734
+  },
+  {
+    "timestamp": "2026-03-18T13:46:02.272565",
+    "frame": 608,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 0.8508516888876332,
+    "dist_right": 2.649148311112367
+  },
+  {
+    "timestamp": "2026-03-18T13:46:02.367643",
+    "frame": 609,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.176277052004155,
+    "dist_right": 2.323722947995845
+  },
+  {
+    "timestamp": "2026-03-18T13:46:02.463673",
+    "frame": 610,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.4599700514221272,
+    "dist_right": 2.0400299485778732
+  },
+  {
+    "timestamp": "2026-03-18T13:46:02.572388",
+    "frame": 611,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.2891896396656763,
+    "dist_right": 2.2108103603343237
+  },
+  {
+    "timestamp": "2026-03-18T13:46:02.679701",
+    "frame": 612,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.5194002516923142,
+    "dist_right": 1.9805997483076854
+  },
+  {
+    "timestamp": "2026-03-18T13:46:02.773891",
+    "frame": 613,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.72826575250111,
+    "dist_right": 1.77173424749889
+  },
+  {
+    "timestamp": "2026-03-18T13:46:02.879860",
+    "frame": 614,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.8956508579511762,
+    "dist_right": 1.6043491420488236
+  },
+  {
+    "timestamp": "2026-03-18T13:46:02.990554",
+    "frame": 615,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.8857484090034022,
+    "dist_right": 1.6142515909965978
+  },
+  {
+    "timestamp": "2026-03-18T13:46:03.091472",
+    "frame": 616,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.5709308708881426,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:03.199541",
+    "frame": 617,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.357489888542501,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:03.301981",
+    "frame": 618,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.1929093534558795,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:03.409664",
+    "frame": 619,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.697612075259747,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:03.516929",
+    "frame": 620,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.9023302201378987,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:03.616523",
+    "frame": 621,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.8567709719545133,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:03.726607",
+    "frame": 622,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 3.0089339433967672,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:03.832594",
+    "frame": 623,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 3.2177544089681978,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:03.941247",
+    "frame": 624,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.698824628511434,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:04.033567",
+    "frame": 625,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.2632155916867402,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:04.125973",
+    "frame": 626,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.9070241694851964,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:04.220710",
+    "frame": 627,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 3.0841901833114505,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:04.321193",
+    "frame": 628,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 3.9525723547038436,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:04.432074",
+    "frame": 629,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 5.0580054472283456,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:04.540944",
+    "frame": 630,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 5.310770685494189,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:04.647302",
+    "frame": 631,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 5.343633127568488,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:04.741437",
+    "frame": 632,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 4.754022380907159,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:04.836295",
+    "frame": 633,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 3.8869299619540407,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:04.929963",
+    "frame": 634,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 3.926341603675634,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:05.045973",
+    "frame": 635,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 4.074247587690369,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:05.157989",
+    "frame": 636,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 3.7548069465785794,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:05.261994",
+    "frame": 637,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 3.8145391483751783,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:05.369475",
+    "frame": 638,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.622392229200344,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:05.479747",
+    "frame": 639,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.4228432462009022,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:05.587431",
+    "frame": 640,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.7668969979807314,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:05.708517",
+    "frame": 641,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.057539656025951,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:05.807363",
+    "frame": 642,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.2312615110464096,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:05.919959",
+    "frame": 643,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.284919263144773,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:06.024751",
+    "frame": 644,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.204895394881964,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:06.119588",
+    "frame": 645,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.8360614305841167,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:06.229817",
+    "frame": 646,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.7021637630755866,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:06.338112",
+    "frame": 647,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.8065889783203222,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:06.448139",
+    "frame": 648,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.771917257363764,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:06.557771",
+    "frame": 649,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.850574963043125,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:06.678717",
+    "frame": 650,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.691761269493007,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:06.780444",
+    "frame": 651,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.6344535065475323,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:06.889729",
+    "frame": 652,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.814752219025742,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:07.003820",
+    "frame": 653,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.873110000392355,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:07.108105",
+    "frame": 654,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.1587786859064644,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:07.201308",
+    "frame": 655,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.920921947687943,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:07.309160",
+    "frame": 656,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.695927449724686,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:07.403847",
+    "frame": 657,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.7599796061588173,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:07.499712",
+    "frame": 658,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.4563997553338894,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:07.599696",
+    "frame": 659,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.2285373250727771,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:07.704030",
+    "frame": 660,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.2239736565913548,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:07.799095",
+    "frame": 661,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.077503363142002,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:07.895197",
+    "frame": 662,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.2785783793670913,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:08.002843",
+    "frame": 663,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.6582397483163338,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:08.100201",
+    "frame": 664,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 1.9041510863455453,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:08.206679",
+    "frame": 665,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.1868706115553342,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:08.302084",
+    "frame": 666,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.2003487344910457,
+    "dist_right": 1.299651265508954
+  },
+  {
+    "timestamp": "2026-03-18T13:46:08.414256",
+    "frame": 667,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.4206493675719267,
+    "dist_right": 1.0793506324280735
+  },
+  {
+    "timestamp": "2026-03-18T13:46:08.525196",
+    "frame": 668,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 2.42225829817637,
+    "dist_right": 1.07774170182363
+  },
+  {
+    "timestamp": "2026-03-18T13:46:08.632371",
+    "frame": 669,
+    "left_invasions": 1,
+    "right_invasions": 3,
+    "dist_left": 3.057902056849594,
+    "dist_right": 0.44209794315040646
+  },
+  {
+    "timestamp": "2026-03-18T13:46:08.750752",
+    "frame": 670,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 4.332227027243584,
+    "dist_right": -0.8322270272435834
+  },
+  {
+    "timestamp": "2026-03-18T13:46:08.874692",
+    "frame": 671,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 3.5314043282238408,
+    "dist_right": -0.03140432822384058
+  },
+  {
+    "timestamp": "2026-03-18T13:46:08.977902",
+    "frame": 672,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 2.5494486219790278,
+    "dist_right": 0.9505513780209722
+  },
+  {
+    "timestamp": "2026-03-18T13:46:09.100037",
+    "frame": 673,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.708697217756838,
+    "dist_right": 1.7913027822431615
+  },
+  {
+    "timestamp": "2026-03-18T13:46:09.202249",
+    "frame": 674,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.023517552701265,
+    "dist_right": 2.4764824472987352
+  },
+  {
+    "timestamp": "2026-03-18T13:46:09.309830",
+    "frame": 675,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 2.498933023113993,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:09.414227",
+    "frame": 676,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 2.075330521981276,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:09.511171",
+    "frame": 677,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.7633691207948305,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:09.619826",
+    "frame": 678,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.8656594655445702,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:09.727174",
+    "frame": 679,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.5501588484009692,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:09.852432",
+    "frame": 680,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.4405025110683705,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:09.953364",
+    "frame": 681,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.62120856557866,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:10.060932",
+    "frame": 682,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.2760138282656504,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:10.178224",
+    "frame": 683,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.3809663271355563,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:10.278769",
+    "frame": 684,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.4820885011304714,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:10.375378",
+    "frame": 685,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.7128164907258143,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:10.469647",
+    "frame": 686,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 2.0088360412944923,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:10.571842",
+    "frame": 687,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 2.248342424146678,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:10.680229",
+    "frame": 688,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 2.529967015469675,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:10.784562",
+    "frame": 689,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 2.29355350805485,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:10.892798",
+    "frame": 690,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 2.1637737451669277,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:10.986025",
+    "frame": 691,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 2.078666177878654,
+    "dist_right": 1.4213338221213458
+  },
+  {
+    "timestamp": "2026-03-18T13:46:11.079309",
+    "frame": 692,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 2.2737479747805174,
+    "dist_right": 1.2262520252194826
+  },
+  {
+    "timestamp": "2026-03-18T13:46:11.175263",
+    "frame": 693,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 2.136294551754802,
+    "dist_right": 1.3637054482451978
+  },
+  {
+    "timestamp": "2026-03-18T13:46:11.281344",
+    "frame": 694,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 2.019299069586713,
+    "dist_right": 1.4807009304132872
+  },
+  {
+    "timestamp": "2026-03-18T13:46:11.391823",
+    "frame": 695,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 2.555252808836177,
+    "dist_right": 0.944747191163823
+  },
+  {
+    "timestamp": "2026-03-18T13:46:11.494532",
+    "frame": 696,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.3279490509553875,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:11.604065",
+    "frame": 697,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.8023878259830108,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:11.711453",
+    "frame": 698,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 2.0201227350720163,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:11.819878",
+    "frame": 699,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.9073427329256574,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:11.914074",
+    "frame": 700,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 2.32016405636998,
+    "dist_right": null
+  },
+  {
+    "timestamp": "2026-03-18T13:46:12.021947",
+    "frame": 701,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.6804554509554503,
+    "dist_right": 1.8195445490445492
+  },
+  {
+    "timestamp": "2026-03-18T13:46:12.120393",
+    "frame": 702,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.731277231189397,
+    "dist_right": 1.768722768810603
+  },
+  {
+    "timestamp": "2026-03-18T13:46:12.230005",
+    "frame": 703,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.7974913936363957,
+    "dist_right": 1.7025086063636046
+  },
+  {
+    "timestamp": "2026-03-18T13:46:12.338111",
+    "frame": 704,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.7934150570377783,
+    "dist_right": 1.7065849429622217
+  },
+  {
+    "timestamp": "2026-03-18T13:46:12.446346",
+    "frame": 705,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.9235912525658412,
+    "dist_right": 1.5764087474341588
+  },
+  {
+    "timestamp": "2026-03-18T13:46:12.541275",
+    "frame": 706,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.6391117739098966,
+    "dist_right": 1.8608882260901034
+  },
+  {
+    "timestamp": "2026-03-18T13:46:12.638771",
+    "frame": 707,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 1.6613997115121086,
+    "dist_right": 1.8386002884878916
+  },
+  {
+    "timestamp": "2026-03-18T13:46:12.746099",
+    "frame": 708,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 0.6325499178694478,
+    "dist_right": 2.867450082130552
+  },
+  {
+    "timestamp": "2026-03-18T13:46:12.842960",
+    "frame": 709,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 0.6704403932587073,
+    "dist_right": 2.8295596067412925
+  },
+  {
+    "timestamp": "2026-03-18T13:46:12.951481",
+    "frame": 710,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 0.7068194475342381,
+    "dist_right": 2.793180552465762
+  },
+  {
+    "timestamp": "2026-03-18T13:46:13.049169",
+    "frame": 711,
+    "left_invasions": 1,
+    "right_invasions": 4,
+    "dist_left": 0.6501683907056981,
+    "dist_right": 2.849831609294302
+  },
+  {
+    "timestamp": "2026-03-18T13:46:13.159293",
+    "frame": 712,
+    "left_invasions": 1,
+    "right_invasions": 5,
+    "dist_left": 3.8629870312383083,
+    "dist_right": -0.36298703123830833
+  },
+  {
+    "timestamp": "2026-03-18T13:46:13.271111",
+    "frame": 713,
+    "left_invasions": 1,
+    "right_invasions": 5,
+    "dist_left": 1.8243989363504387,
+    "dist_right": 1.675601063649561
+  },
+  {
+    "timestamp": "2026-03-18T13:46:13.379240",
+    "frame": 714,
+    "left_invasions": 1,
+    "right_invasions": 5,
+    "dist_left": 1.8242753793789637,
+    "dist_right": 1.675724620621036
+  },
+  {
+    "timestamp": "2026-03-18T13:46:13.472277",
+    "frame": 715,
+    "left_invasions": 1,
+    "right_invasions": 5,
+    "dist_left": 1.2437568928132383,
+    "dist_right": 2.2562431071867617
+  },
+  {
+    "timestamp": "2026-03-18T13:46:13.567806",
+    "frame": 716,
+    "left_invasions": 1,
+    "right_invasions": 5,
+    "dist_left": 1.569698259621904,
+    "dist_right": 1.9303017403780962
+  },
+  {
+    "timestamp": "2026-03-18T13:46:13.662522",
+    "frame": 717,
+    "left_invasions": 1,
+    "right_invasions": 5,
+    "dist_left": 1.6072974473629922,
+    "dist_right": 1.8927025526370078
+  },
+  {
+    "timestamp": "2026-03-18T13:46:13.773960",
+    "frame": 718,
+    "left_invasions": 1,
+    "right_invasions": 5,
+    "dist_left": 2.491275839212915,
+    "dist_right": 1.0087241607870847
+  },
+  {
+    "timestamp": "2026-03-18T13:46:13.883455",
+    "frame": 719,
+    "left_invasions": 1,
+    "right_invasions": 5,
+    "dist_left": 2.889239702018607,
+    "dist_right": 0.6107602979813925
+  },
+  {
+    "timestamp": "2026-03-18T13:46:13.990777",
+    "frame": 720,
+    "left_invasions": 1,
+    "right_invasions": 5,
+    "dist_left": 2.862964742260727,
+    "dist_right": 0.6370352577392733
+  },
+  {
+    "timestamp": "2026-03-18T13:46:14.098845",
+    "frame": 721,
+    "left_invasions": 1,
+    "right_invasions": 5,
+    "dist_left": 2.581818786605679,
+    "dist_right": 0.9181812133943209
+  },
+  {
+    "timestamp": "2026-03-18T13:46:14.219870",
+    "frame": 722,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 6.462619739469076,
+    "dist_right": -2.962619739469076
+  },
+  {
+    "timestamp": "2026-03-18T13:46:14.321036",
+    "frame": 723,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 4.189896936582335,
+    "dist_right": -0.6898969365823352
+  },
+  {
+    "timestamp": "2026-03-18T13:46:14.444198",
+    "frame": 724,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 1.9865227088165436,
+    "dist_right": 1.5134772911834562
+  },
+  {
+    "timestamp": "2026-03-18T13:46:14.550932",
+    "frame": 725,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 2.0986355067460365,
+    "dist_right": 1.401364493253963
+  },
+  {
+    "timestamp": "2026-03-18T13:46:14.653480",
+    "frame": 726,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 1.9741376351056334,
+    "dist_right": 1.5258623648943666
+  },
+  {
+    "timestamp": "2026-03-18T13:46:14.758262",
+    "frame": 727,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 2.132193440582845,
+    "dist_right": 1.3678065594171551
+  },
+  {
+    "timestamp": "2026-03-18T13:46:14.866098",
+    "frame": 728,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 2.990836345605468,
+    "dist_right": 0.5091636543945317
+  },
+  {
+    "timestamp": "2026-03-18T13:46:14.974634",
+    "frame": 729,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 0.9975894728692488,
+    "dist_right": 2.5024105271307513
+  },
+  {
+    "timestamp": "2026-03-18T13:46:15.083667",
+    "frame": 730,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 3.1111593990934208,
+    "dist_right": 0.3888406009065796
+  },
+  {
+    "timestamp": "2026-03-18T13:46:15.195416",
+    "frame": 731,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 2.916493024262846,
+    "dist_right": 0.583506975737154
+  },
+  {
+    "timestamp": "2026-03-18T13:46:15.304103",
+    "frame": 732,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 2.5679861538559146,
+    "dist_right": 0.9320138461440857
+  },
+  {
+    "timestamp": "2026-03-18T13:46:15.415083",
+    "frame": 733,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 2.824936710801956,
+    "dist_right": 0.6750632891980438
+  },
+  {
+    "timestamp": "2026-03-18T13:46:15.521107",
+    "frame": 734,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 3.27961807871606,
+    "dist_right": 0.22038192128393988
+  },
+  {
+    "timestamp": "2026-03-18T13:46:15.632005",
+    "frame": 735,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 3.1926252416813434,
+    "dist_right": 0.3073747583186566
+  },
+  {
+    "timestamp": "2026-03-18T13:46:15.741127",
+    "frame": 736,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 2.902727218064178,
+    "dist_right": 0.5972727819358221
+  },
+  {
+    "timestamp": "2026-03-18T13:46:15.851724",
+    "frame": 737,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 3.1534579544778696,
+    "dist_right": 0.3465420455221305
+  },
+  {
+    "timestamp": "2026-03-18T13:46:15.960344",
+    "frame": 738,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 2.8320100500875918,
+    "dist_right": 0.6679899499124082
+  },
+  {
+    "timestamp": "2026-03-18T13:46:16.068589",
+    "frame": 739,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 2.629583707670113,
+    "dist_right": 0.8704162923298875
+  },
+  {
+    "timestamp": "2026-03-18T13:46:16.164019",
+    "frame": 740,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 2.528022885855885,
+    "dist_right": 0.9719771141441147
+  },
+  {
+    "timestamp": "2026-03-18T13:46:16.260137",
+    "frame": 741,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 1.3160156902724804,
+    "dist_right": 2.1839843097275193
+  },
+  {
+    "timestamp": "2026-03-18T13:46:16.374235",
+    "frame": 742,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 1.533075562693369,
+    "dist_right": 1.9669244373066308
+  },
+  {
+    "timestamp": "2026-03-18T13:46:16.479679",
+    "frame": 743,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 2.0145985692443733,
+    "dist_right": 1.4854014307556263
+  },
+  {
+    "timestamp": "2026-03-18T13:46:16.589721",
+    "frame": 744,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 2.0430352506137983,
+    "dist_right": 1.4569647493862017
+  },
+  {
+    "timestamp": "2026-03-18T13:46:16.697708",
+    "frame": 745,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 1.9759843505368238,
+    "dist_right": 1.5240156494631762
+  },
+  {
+    "timestamp": "2026-03-18T13:46:16.791772",
+    "frame": 746,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 2.1668141890994255,
+    "dist_right": 1.3331858109005745
+  },
+  {
+    "timestamp": "2026-03-18T13:46:16.912350",
+    "frame": 747,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 1.6041115635361571,
+    "dist_right": 1.8958884364638433
+  },
+  {
+    "timestamp": "2026-03-18T13:46:17.023590",
+    "frame": 748,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 1.6069664954530651,
+    "dist_right": 1.8930335045469353
+  },
+  {
+    "timestamp": "2026-03-18T13:46:17.126896",
+    "frame": 749,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 1.5873614110352448,
+    "dist_right": 1.9126385889647552
+  },
+  {
+    "timestamp": "2026-03-18T13:46:17.230406",
+    "frame": 750,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 1.550389532202715,
+    "dist_right": 1.9496104677972852
+  },
+  {
+    "timestamp": "2026-03-18T13:46:17.326048",
+    "frame": 751,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 1.6212507773013214,
+    "dist_right": 1.8787492226986786
+  },
+  {
+    "timestamp": "2026-03-18T13:46:17.432919",
+    "frame": 752,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 1.261655469565405,
+    "dist_right": 2.238344530434595
+  },
+  {
+    "timestamp": "2026-03-18T13:46:17.529131",
+    "frame": 753,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 1.0067685861947888,
+    "dist_right": 2.493231413805211
+  },
+  {
+    "timestamp": "2026-03-18T13:46:17.639644",
+    "frame": 754,
+    "left_invasions": 1,
+    "right_invasions": 6,
+    "dist_left": 0.7002412223537704,
+    "dist_right": 2.7997587776462294
+  },
+  {
+    "timestamp": "2026-03-18T13:46:17.748366",
+    "frame": 755,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": -0.8450880686930534,
+    "dist_right": 4.3450880686930535
+  },
+  {
+    "timestamp": "2026-03-18T13:46:17.870855",
+    "frame": 756,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": -3.931708498062273,
+    "dist_right": 7.431708498062274
+  },
+  {
+    "timestamp": "2026-03-18T13:46:17.968896",
+    "frame": 757,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": -216.83319054417788,
+    "dist_right": 220.33319054417788
+  },
+  {
+    "timestamp": "2026-03-18T13:46:18.077878",
+    "frame": 758,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": -9.863917431512407,
+    "dist_right": 13.363917431512407
+  },
+  {
+    "timestamp": "2026-03-18T13:46:18.175827",
+    "frame": 759,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": null,
+    "dist_right": 1.0752834252771708
+  },
+  {
+    "timestamp": "2026-03-18T13:46:18.283941",
+    "frame": 760,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": null,
+    "dist_right": 1.4289129445925486
+  },
+  {
+    "timestamp": "2026-03-18T13:46:18.404290",
+    "frame": 761,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": null,
+    "dist_right": 1.3875947414456566
+  },
+  {
+    "timestamp": "2026-03-18T13:46:18.504792",
+    "frame": 762,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": null,
+    "dist_right": 1.3143647275907675
+  },
+  {
+    "timestamp": "2026-03-18T13:46:18.625160",
+    "frame": 763,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": null,
+    "dist_right": 1.2857486052760905
+  },
+  {
+    "timestamp": "2026-03-18T13:46:18.737204",
+    "frame": 764,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": null,
+    "dist_right": 1.117519371980817
+  },
+  {
+    "timestamp": "2026-03-18T13:46:18.835920",
+    "frame": 765,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": null,
+    "dist_right": 1.2219041899996135
+  },
+  {
+    "timestamp": "2026-03-18T13:46:18.943028",
+    "frame": 766,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": null,
+    "dist_right": 1.4054900904852756
+  },
+  {
+    "timestamp": "2026-03-18T13:46:19.059910",
+    "frame": 767,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": null,
+    "dist_right": 1.5050045308954776
+  },
+  {
+    "timestamp": "2026-03-18T13:46:19.168328",
+    "frame": 768,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": null,
+    "dist_right": 1.1640144788179319
+  },
+  {
+    "timestamp": "2026-03-18T13:46:19.287707",
+    "frame": 769,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": null,
+    "dist_right": 1.3009521933926358
+  },
+  {
+    "timestamp": "2026-03-18T13:46:19.411342",
+    "frame": 770,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": null,
+    "dist_right": 1.2641159637466233
+  },
+  {
+    "timestamp": "2026-03-18T13:46:19.527045",
+    "frame": 771,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": null,
+    "dist_right": 1.1993473526821614
+  },
+  {
+    "timestamp": "2026-03-18T13:46:19.640266",
+    "frame": 772,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": null,
+    "dist_right": 1.2601271991810659
+  },
+  {
+    "timestamp": "2026-03-18T13:46:19.754940",
+    "frame": 773,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": null,
+    "dist_right": 1.1710339955559173
+  },
+  {
+    "timestamp": "2026-03-18T13:46:19.872567",
+    "frame": 774,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3762197753345544,
+    "dist_right": 2.1237802246654454
+  },
+  {
+    "timestamp": "2026-03-18T13:46:19.981817",
+    "frame": 775,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2852395219879071,
+    "dist_right": 2.214760478012093
+  },
+  {
+    "timestamp": "2026-03-18T13:46:20.092348",
+    "frame": 776,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2007414359021245,
+    "dist_right": 2.2992585640978755
+  },
+  {
+    "timestamp": "2026-03-18T13:46:20.217235",
+    "frame": 777,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3287494294922546,
+    "dist_right": 2.171250570507745
+  },
+  {
+    "timestamp": "2026-03-18T13:46:20.316996",
+    "frame": 778,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3630494487307085,
+    "dist_right": 2.1369505512692912
+  },
+  {
+    "timestamp": "2026-03-18T13:46:20.434095",
+    "frame": 779,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1805028166357239,
+    "dist_right": 2.319497183364276
+  },
+  {
+    "timestamp": "2026-03-18T13:46:20.539072",
+    "frame": 780,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3503103214644154,
+    "dist_right": 2.1496896785355846
+  },
+  {
+    "timestamp": "2026-03-18T13:46:20.652433",
+    "frame": 781,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.4305127817855003,
+    "dist_right": 2.0694872182145
+  },
+  {
+    "timestamp": "2026-03-18T13:46:20.758061",
+    "frame": 782,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.510688810507074,
+    "dist_right": 1.9893111894929263
+  },
+  {
+    "timestamp": "2026-03-18T13:46:20.875401",
+    "frame": 783,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.6898087753187205,
+    "dist_right": 1.8101912246812795
+  },
+  {
+    "timestamp": "2026-03-18T13:46:20.998292",
+    "frame": 784,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 2.0549023969582896,
+    "dist_right": 1.4450976030417106
+  },
+  {
+    "timestamp": "2026-03-18T13:46:21.105132",
+    "frame": 785,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.9877238631656464,
+    "dist_right": 1.5122761368343536
+  },
+  {
+    "timestamp": "2026-03-18T13:46:21.207123",
+    "frame": 786,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.5122031559572695,
+    "dist_right": 1.9877968440427303
+  },
+  {
+    "timestamp": "2026-03-18T13:46:21.316833",
+    "frame": 787,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3314521160446517,
+    "dist_right": 2.1685478839553483
+  },
+  {
+    "timestamp": "2026-03-18T13:46:21.422755",
+    "frame": 788,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.8419903432214536,
+    "dist_right": 2.6580096567785465
+  },
+  {
+    "timestamp": "2026-03-18T13:46:21.534310",
+    "frame": 789,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.45185549938888153,
+    "dist_right": 3.0481445006111185
+  },
+  {
+    "timestamp": "2026-03-18T13:46:21.646202",
+    "frame": 790,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.47051660000261464,
+    "dist_right": 3.029483399997385
+  },
+  {
+    "timestamp": "2026-03-18T13:46:21.756269",
+    "frame": 791,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.41524748184046767,
+    "dist_right": 3.084752518159532
+  },
+  {
+    "timestamp": "2026-03-18T13:46:21.862757",
+    "frame": 792,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.4910959501023116,
+    "dist_right": 3.008904049897689
+  },
+  {
+    "timestamp": "2026-03-18T13:46:21.970403",
+    "frame": 793,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.5378261626357197,
+    "dist_right": 2.9621738373642805
+  },
+  {
+    "timestamp": "2026-03-18T13:46:22.092393",
+    "frame": 794,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.7476492707478741,
+    "dist_right": 2.7523507292521256
+  },
+  {
+    "timestamp": "2026-03-18T13:46:22.225041",
+    "frame": 795,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.9831963302351786,
+    "dist_right": 2.5168036697648213
+  },
+  {
+    "timestamp": "2026-03-18T13:46:22.342911",
+    "frame": 796,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1200383876552025,
+    "dist_right": 2.3799616123447978
+  },
+  {
+    "timestamp": "2026-03-18T13:46:22.451849",
+    "frame": 797,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2358034475823434,
+    "dist_right": 2.264196552417657
+  },
+  {
+    "timestamp": "2026-03-18T13:46:22.569413",
+    "frame": 798,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3988767157374862,
+    "dist_right": 2.101123284262514
+  },
+  {
+    "timestamp": "2026-03-18T13:46:22.688026",
+    "frame": 799,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.5591799400601714,
+    "dist_right": 1.9408200599398284
+  },
+  {
+    "timestamp": "2026-03-18T13:46:22.814567",
+    "frame": 800,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3577426112772395,
+    "dist_right": 2.1422573887227605
+  },
+  {
+    "timestamp": "2026-03-18T13:46:22.925998",
+    "frame": 801,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.8789277917845484,
+    "dist_right": 1.6210722082154514
+  },
+  {
+    "timestamp": "2026-03-18T13:46:23.041011",
+    "frame": 802,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 2.4574341658602834,
+    "dist_right": 1.042565834139717
+  },
+  {
+    "timestamp": "2026-03-18T13:46:23.168697",
+    "frame": 803,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 2.746146306529564,
+    "dist_right": 0.7538536934704362
+  },
+  {
+    "timestamp": "2026-03-18T13:46:23.290523",
+    "frame": 804,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.8236372461358696,
+    "dist_right": 1.6763627538641306
+  },
+  {
+    "timestamp": "2026-03-18T13:46:23.417849",
+    "frame": 805,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.626138745901849,
+    "dist_right": 1.8738612540981505
+  },
+  {
+    "timestamp": "2026-03-18T13:46:23.545074",
+    "frame": 806,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3508291608668104,
+    "dist_right": 2.1491708391331894
+  },
+  {
+    "timestamp": "2026-03-18T13:46:23.679693",
+    "frame": 807,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1801884988440567,
+    "dist_right": 2.3198115011559435
+  },
+  {
+    "timestamp": "2026-03-18T13:46:23.796119",
+    "frame": 808,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.4796766706689704,
+    "dist_right": 2.02032332933103
+  },
+  {
+    "timestamp": "2026-03-18T13:46:23.931424",
+    "frame": 809,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3584968948607652,
+    "dist_right": 2.141503105139235
+  },
+  {
+    "timestamp": "2026-03-18T13:46:24.056982",
+    "frame": 810,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.272608896970283,
+    "dist_right": 2.227391103029717
+  },
+  {
+    "timestamp": "2026-03-18T13:46:24.177792",
+    "frame": 811,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2277689215615581,
+    "dist_right": 2.2722310784384416
+  },
+  {
+    "timestamp": "2026-03-18T13:46:24.314392",
+    "frame": 812,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.0653687731883434,
+    "dist_right": 2.434631226811657
+  },
+  {
+    "timestamp": "2026-03-18T13:46:24.452252",
+    "frame": 813,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.111680389515504,
+    "dist_right": 2.388319610484496
+  },
+  {
+    "timestamp": "2026-03-18T13:46:24.561404",
+    "frame": 814,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.0362862841572167,
+    "dist_right": 2.4637137158427835
+  },
+  {
+    "timestamp": "2026-03-18T13:46:24.675530",
+    "frame": 815,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2294835583277892,
+    "dist_right": 2.2705164416722106
+  },
+  {
+    "timestamp": "2026-03-18T13:46:24.792450",
+    "frame": 816,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2960045946827525,
+    "dist_right": 2.2039954053172477
+  },
+  {
+    "timestamp": "2026-03-18T13:46:24.919769",
+    "frame": 817,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3370463701621147,
+    "dist_right": 2.1629536298378853
+  },
+  {
+    "timestamp": "2026-03-18T13:46:25.033351",
+    "frame": 818,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.315866665426293,
+    "dist_right": 2.184133334573707
+  },
+  {
+    "timestamp": "2026-03-18T13:46:25.156345",
+    "frame": 819,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1706480171539908,
+    "dist_right": 2.329351982846009
+  },
+  {
+    "timestamp": "2026-03-18T13:46:25.300293",
+    "frame": 820,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.0690135219042265,
+    "dist_right": 2.4309864780957735
+  },
+  {
+    "timestamp": "2026-03-18T13:46:25.449007",
+    "frame": 821,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.0131404541720708,
+    "dist_right": 2.4868595458279295
+  },
+  {
+    "timestamp": "2026-03-18T13:46:25.596982",
+    "frame": 822,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1985119578354202,
+    "dist_right": 2.3014880421645794
+  },
+  {
+    "timestamp": "2026-03-18T13:46:25.727643",
+    "frame": 823,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3510374605909001,
+    "dist_right": 2.1489625394090996
+  },
+  {
+    "timestamp": "2026-03-18T13:46:25.858550",
+    "frame": 824,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.4259873291625733,
+    "dist_right": 2.0740126708374267
+  },
+  {
+    "timestamp": "2026-03-18T13:46:25.976608",
+    "frame": 825,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3326311890244056,
+    "dist_right": 2.1673688109755944
+  },
+  {
+    "timestamp": "2026-03-18T13:46:26.089975",
+    "frame": 826,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2404746991397722,
+    "dist_right": 2.259525300860228
+  },
+  {
+    "timestamp": "2026-03-18T13:46:26.203064",
+    "frame": 827,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2746135329118293,
+    "dist_right": 2.2253864670881707
+  },
+  {
+    "timestamp": "2026-03-18T13:46:26.313069",
+    "frame": 828,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.24446340260685,
+    "dist_right": 2.25553659739315
+  },
+  {
+    "timestamp": "2026-03-18T13:46:26.424989",
+    "frame": 829,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1382701184988977,
+    "dist_right": 2.3617298815011023
+  },
+  {
+    "timestamp": "2026-03-18T13:46:26.532535",
+    "frame": 830,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.113416595769608,
+    "dist_right": 2.386583404230392
+  },
+  {
+    "timestamp": "2026-03-18T13:46:26.642413",
+    "frame": 831,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1569366554283422,
+    "dist_right": 2.3430633445716578
+  },
+  {
+    "timestamp": "2026-03-18T13:46:26.757284",
+    "frame": 832,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1456264529223674,
+    "dist_right": 2.3543735470776324
+  },
+  {
+    "timestamp": "2026-03-18T13:46:26.874979",
+    "frame": 833,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2581379087085571,
+    "dist_right": 2.241862091291443
+  },
+  {
+    "timestamp": "2026-03-18T13:46:26.981752",
+    "frame": 834,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.4375019229733563,
+    "dist_right": 2.062498077026644
+  },
+  {
+    "timestamp": "2026-03-18T13:46:27.094040",
+    "frame": 835,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3978537162930618,
+    "dist_right": 2.1021462837069382
+  },
+  {
+    "timestamp": "2026-03-18T13:46:27.204271",
+    "frame": 836,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.488622132147289,
+    "dist_right": 2.0113778678527106
+  },
+  {
+    "timestamp": "2026-03-18T13:46:27.312635",
+    "frame": 837,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.379466304566013,
+    "dist_right": 2.1205336954339873
+  },
+  {
+    "timestamp": "2026-03-18T13:46:27.432317",
+    "frame": 838,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3725938698777245,
+    "dist_right": 2.1274061301222758
+  },
+  {
+    "timestamp": "2026-03-18T13:46:27.551111",
+    "frame": 839,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3098828599486954,
+    "dist_right": 2.1901171400513046
+  },
+  {
+    "timestamp": "2026-03-18T13:46:27.659164",
+    "frame": 840,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.324744485656467,
+    "dist_right": 2.1752555143435335
+  },
+  {
+    "timestamp": "2026-03-18T13:46:27.764023",
+    "frame": 841,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3210145242642093,
+    "dist_right": 2.178985475735791
+  },
+  {
+    "timestamp": "2026-03-18T13:46:27.877592",
+    "frame": 842,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3830022982221695,
+    "dist_right": 2.1169977017778305
+  },
+  {
+    "timestamp": "2026-03-18T13:46:27.982274",
+    "frame": 843,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.24242316294283,
+    "dist_right": 2.25757683705717
+  },
+  {
+    "timestamp": "2026-03-18T13:46:28.099803",
+    "frame": 844,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2615058387522542,
+    "dist_right": 2.2384941612477456
+  },
+  {
+    "timestamp": "2026-03-18T13:46:28.202975",
+    "frame": 845,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1744271735950138,
+    "dist_right": 2.3255728264049864
+  },
+  {
+    "timestamp": "2026-03-18T13:46:28.311634",
+    "frame": 846,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1065860334803346,
+    "dist_right": 2.3934139665196654
+  },
+  {
+    "timestamp": "2026-03-18T13:46:28.422961",
+    "frame": 847,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2334499564142498,
+    "dist_right": 2.26655004358575
+  },
+  {
+    "timestamp": "2026-03-18T13:46:28.539009",
+    "frame": 848,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.249658588916325,
+    "dist_right": 2.250341411083675
+  },
+  {
+    "timestamp": "2026-03-18T13:46:28.641608",
+    "frame": 849,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3368331949092087,
+    "dist_right": 2.1631668050907913
+  },
+  {
+    "timestamp": "2026-03-18T13:46:28.752917",
+    "frame": 850,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2358697878960851,
+    "dist_right": 2.264130212103915
+  },
+  {
+    "timestamp": "2026-03-18T13:46:28.859078",
+    "frame": 851,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1943278438217306,
+    "dist_right": 2.3056721561782694
+  },
+  {
+    "timestamp": "2026-03-18T13:46:28.968189",
+    "frame": 852,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.0652291006915893,
+    "dist_right": 2.4347708993084107
+  },
+  {
+    "timestamp": "2026-03-18T13:46:29.093136",
+    "frame": 853,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.982225969726977,
+    "dist_right": 2.517774030273023
+  },
+  {
+    "timestamp": "2026-03-18T13:46:29.207036",
+    "frame": 854,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.106120444710454,
+    "dist_right": 2.393879555289546
+  },
+  {
+    "timestamp": "2026-03-18T13:46:29.318559",
+    "frame": 855,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.9530480477041762,
+    "dist_right": 2.546951952295824
+  },
+  {
+    "timestamp": "2026-03-18T13:46:29.420640",
+    "frame": 856,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.0007683202310849,
+    "dist_right": 2.499231679768915
+  },
+  {
+    "timestamp": "2026-03-18T13:46:29.525436",
+    "frame": 857,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.0931199773478615,
+    "dist_right": 2.406880022652139
+  },
+  {
+    "timestamp": "2026-03-18T13:46:29.618837",
+    "frame": 858,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1594338550390095,
+    "dist_right": 2.3405661449609902
+  },
+  {
+    "timestamp": "2026-03-18T13:46:29.721203",
+    "frame": 859,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.297800567301799,
+    "dist_right": 2.202199432698201
+  },
+  {
+    "timestamp": "2026-03-18T13:46:29.833674",
+    "frame": 860,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.4270203953895302,
+    "dist_right": 2.0729796046104694
+  },
+  {
+    "timestamp": "2026-03-18T13:46:29.943595",
+    "frame": 861,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3408290565479433,
+    "dist_right": 2.1591709434520565
+  },
+  {
+    "timestamp": "2026-03-18T13:46:30.052315",
+    "frame": 862,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1940568494830064,
+    "dist_right": 2.305943150516993
+  },
+  {
+    "timestamp": "2026-03-18T13:46:30.162066",
+    "frame": 863,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.0437294538556505,
+    "dist_right": 2.4562705461443497
+  },
+  {
+    "timestamp": "2026-03-18T13:46:30.264590",
+    "frame": 864,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.8017278341032269,
+    "dist_right": 2.698272165896773
+  },
+  {
+    "timestamp": "2026-03-18T13:46:30.367026",
+    "frame": 865,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.7452667933178002,
+    "dist_right": 2.7547332066822
+  },
+  {
+    "timestamp": "2026-03-18T13:46:30.457530",
+    "frame": 866,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.9400616065499332,
+    "dist_right": 2.5599383934500666
+  },
+  {
+    "timestamp": "2026-03-18T13:46:30.560620",
+    "frame": 867,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2684172618931089,
+    "dist_right": 2.231582738106891
+  },
+  {
+    "timestamp": "2026-03-18T13:46:30.686544",
+    "frame": 868,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3609700334140842,
+    "dist_right": 2.1390299665859156
+  },
+  {
+    "timestamp": "2026-03-18T13:46:30.809418",
+    "frame": 869,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.5949037651840383,
+    "dist_right": 1.9050962348159615
+  },
+  {
+    "timestamp": "2026-03-18T13:46:30.940644",
+    "frame": 870,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3358938401421732,
+    "dist_right": 2.1641061598578264
+  },
+  {
+    "timestamp": "2026-03-18T13:46:31.080824",
+    "frame": 871,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3155857994927564,
+    "dist_right": 2.1844142005072436
+  },
+  {
+    "timestamp": "2026-03-18T13:46:31.196333",
+    "frame": 872,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.4672294536981731,
+    "dist_right": 2.0327705463018266
+  },
+  {
+    "timestamp": "2026-03-18T13:46:31.289057",
+    "frame": 873,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2844587662771847,
+    "dist_right": 2.2155412337228158
+  },
+  {
+    "timestamp": "2026-03-18T13:46:31.387970",
+    "frame": 874,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3833341932091037,
+    "dist_right": 2.116665806790896
+  },
+  {
+    "timestamp": "2026-03-18T13:46:31.495669",
+    "frame": 875,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.4277649107305022,
+    "dist_right": 2.072235089269498
+  },
+  {
+    "timestamp": "2026-03-18T13:46:31.594951",
+    "frame": 876,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2802600957044394,
+    "dist_right": 2.2197399042955603
+  },
+  {
+    "timestamp": "2026-03-18T13:46:31.708408",
+    "frame": 877,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2899800852553058,
+    "dist_right": 2.210019914744694
+  },
+  {
+    "timestamp": "2026-03-18T13:46:31.818490",
+    "frame": 878,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.192995277986154,
+    "dist_right": 2.3070047220138465
+  },
+  {
+    "timestamp": "2026-03-18T13:46:31.931356",
+    "frame": 879,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.0021659483073797,
+    "dist_right": 2.49783405169262
+  },
+  {
+    "timestamp": "2026-03-18T13:46:32.044882",
+    "frame": 880,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.061737370782247,
+    "dist_right": 2.4382626292177525
+  },
+  {
+    "timestamp": "2026-03-18T13:46:32.169612",
+    "frame": 881,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.9744144448481299,
+    "dist_right": 2.52558555515187
+  },
+  {
+    "timestamp": "2026-03-18T13:46:32.295237",
+    "frame": 882,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1453971869370905,
+    "dist_right": 2.3546028130629093
+  },
+  {
+    "timestamp": "2026-03-18T13:46:32.410577",
+    "frame": 883,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.9947489174598575,
+    "dist_right": 2.505251082540142
+  },
+  {
+    "timestamp": "2026-03-18T13:46:32.519140",
+    "frame": 884,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.8381023351101557,
+    "dist_right": 2.6618976648898443
+  },
+  {
+    "timestamp": "2026-03-18T13:46:32.630398",
+    "frame": 885,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.5655295734071923,
+    "dist_right": 2.934470426592808
+  },
+  {
+    "timestamp": "2026-03-18T13:46:32.738478",
+    "frame": 886,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.36623859714358975,
+    "dist_right": 3.1337614028564102
+  },
+  {
+    "timestamp": "2026-03-18T13:46:32.846809",
+    "frame": 887,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.5394080374231711,
+    "dist_right": 2.960591962576829
+  },
+  {
+    "timestamp": "2026-03-18T13:46:32.953485",
+    "frame": 888,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.5330028127932472,
+    "dist_right": 2.9669971872067524
+  },
+  {
+    "timestamp": "2026-03-18T13:46:33.074814",
+    "frame": 889,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.9214130886694072,
+    "dist_right": 2.5785869113305924
+  },
+  {
+    "timestamp": "2026-03-18T13:46:33.200179",
+    "frame": 890,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.135666264034123,
+    "dist_right": 2.364333735965877
+  },
+  {
+    "timestamp": "2026-03-18T13:46:33.307926",
+    "frame": 891,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2963416845532967,
+    "dist_right": 2.2036583154467033
+  },
+  {
+    "timestamp": "2026-03-18T13:46:33.414246",
+    "frame": 892,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3618173471386734,
+    "dist_right": 2.1381826528613264
+  },
+  {
+    "timestamp": "2026-03-18T13:46:33.530101",
+    "frame": 893,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.4218423473217308,
+    "dist_right": 2.0781576526782697
+  },
+  {
+    "timestamp": "2026-03-18T13:46:33.657454",
+    "frame": 894,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.4561882684517933,
+    "dist_right": 2.0438117315482067
+  },
+  {
+    "timestamp": "2026-03-18T13:46:33.779003",
+    "frame": 895,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3576758574707388,
+    "dist_right": 2.142324142529261
+  },
+  {
+    "timestamp": "2026-03-18T13:46:33.897273",
+    "frame": 896,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1926997633665577,
+    "dist_right": 2.3073002366334423
+  },
+  {
+    "timestamp": "2026-03-18T13:46:34.015071",
+    "frame": 897,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.005715690960716,
+    "dist_right": 2.494284309039284
+  },
+  {
+    "timestamp": "2026-03-18T13:46:34.132748",
+    "frame": 898,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.8592155838942195,
+    "dist_right": 2.640784416105781
+  },
+  {
+    "timestamp": "2026-03-18T13:46:34.237241",
+    "frame": 899,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.773008797965286,
+    "dist_right": 2.7269912020347142
+  },
+  {
+    "timestamp": "2026-03-18T13:46:34.348994",
+    "frame": 900,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 0.8961938595084868,
+    "dist_right": 2.603806140491513
+  },
+  {
+    "timestamp": "2026-03-18T13:46:34.455777",
+    "frame": 901,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.0418004485368493,
+    "dist_right": 2.4581995514631507
+  },
+  {
+    "timestamp": "2026-03-18T13:46:34.552814",
+    "frame": 902,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.2488588136069698,
+    "dist_right": 2.2511411863930304
+  },
+  {
+    "timestamp": "2026-03-18T13:46:34.681120",
+    "frame": 903,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.4083307502187739,
+    "dist_right": 2.0916692497812264
+  },
+  {
+    "timestamp": "2026-03-18T13:46:34.801737",
+    "frame": 904,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.5500202382907813,
+    "dist_right": 1.9499797617092185
+  },
+  {
+    "timestamp": "2026-03-18T13:46:34.929132",
+    "frame": 905,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.5191180674474014,
+    "dist_right": 1.9808819325525988
+  },
+  {
+    "timestamp": "2026-03-18T13:46:35.053388",
+    "frame": 906,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.5371169023368707,
+    "dist_right": 1.9628830976631293
+  },
+  {
+    "timestamp": "2026-03-18T13:46:35.177085",
+    "frame": 907,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.4423731370250927,
+    "dist_right": 2.057626862974907
+  },
+  {
+    "timestamp": "2026-03-18T13:46:35.288773",
+    "frame": 908,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.6129874991364972,
+    "dist_right": 1.887012500863503
+  },
+  {
+    "timestamp": "2026-03-18T13:46:35.423262",
+    "frame": 909,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.461489177145831,
+    "dist_right": 2.038510822854169
+  },
+  {
+    "timestamp": "2026-03-18T13:46:35.540486",
+    "frame": 910,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1927426310067182,
+    "dist_right": 2.3072573689932816
+  },
+  {
+    "timestamp": "2026-03-18T13:46:35.665272",
+    "frame": 911,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.3944478545209638,
+    "dist_right": 2.105552145479036
+  },
+  {
+    "timestamp": "2026-03-18T13:46:35.774464",
+    "frame": 912,
+    "left_invasions": 2,
+    "right_invasions": 6,
+    "dist_left": 1.1417125879896748,
+    "dist_right": 2.358287412010325
+  }
+]

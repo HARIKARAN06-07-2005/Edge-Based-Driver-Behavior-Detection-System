@@ -1,0 +1,9 @@
+{
+    "avg_lane_offset": 2.27,
+    "total_lane_invasions": 2612,
+    "tailgating_vehicles": 1,
+    "avg_tailgating_duration": 0.05,
+    "min_distance": 5.67,
+    "avg_risk": 1.75,
+    "final_behavior": "WARNING \ud83d\udfe1"
+}

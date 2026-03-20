@@ -1,0 +1,20 @@
+[
+    {
+        "timestamp": "2026-03-18 14:18:55",
+        "track_id": 19,
+        "vehicle_type": "car",
+        "distance_m": 5.74,
+        "safe_distance_m": 10,
+        "risk": 1.74,
+        "tailgating_duration_s": 0.0
+    },
+    {
+        "timestamp": "2026-03-18 14:18:55",
+        "track_id": 19,
+        "vehicle_type": "car",
+        "distance_m": 5.67,
+        "safe_distance_m": 10,
+        "risk": 1.76,
+        "tailgating_duration_s": 0.05
+    }
+]
